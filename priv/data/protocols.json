@@ -1,0 +1,3522 @@
+{
+  "protocols": [
+    {
+      "name": "Axion.League",
+      "contracts": []
+    },
+    {
+      "name": "Axion.Referral",
+      "contracts": []
+    },
+    {
+      "name": "MantaSwap",
+      "contracts": [
+        {
+          "address": "kujira1t080uepm2jmlrduqk433fappatjy2zha7tqg0p0dj55f4zccqzmqmvcgj6",
+          "name": "MantaSwap"
+        }
+      ]
+    },
+    {
+      "name": "Fin",
+      "contracts":[
+        {
+          "address":"kujira1wl003xxwqltxpg5pkre0rl605e406ktmq5gnv0ngyjamq69mc2kqm06ey6",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"KUJI-USK",
+          "num":"ukuji"
+        },
+        {
+          "address":"kujira1t5tnqxu8rvfcnvlnyq9acn0d52nhvt8at4ru8cdpm2vlp2xxpg6qs3uwnl",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"USDC-USK",
+          "num":"USDC"
+        },
+        {
+          "address":"kujira1t5tnqxu8rvfcnvlnyq9acn0d52nhvt8at4ru8cdpm2vlp2xxpg6qs3uwnl",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"HANS-USK",
+          "num":"HANS"
+        },
+        {
+          "address":"kujira14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9sl4e867",
+          "den":"USDC.axl",
+          "name":"KUJI-USDC.axl",
+          "num":"ukuji"
+        },
+        {
+          "address":"kujira1mf4v3x3pkuthha5a4r9jd0slgulcxkucy4weuqsvx2n030twduzqewuznf",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"MNTA-USK",
+          "num":"MNTA"
+        },
+        {
+          "address":"kujira1ggtmfuktfcf6plhtdejyyqn5de5uge3tef0jv64ru68h2ctuvyqs3355mn",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"NSTK-USK",
+          "num":"NSTK"
+        },
+        {
+          "address":"kujira1nkgq8xl4flsau7v3vphr3ayc7tprgazg6pzjmq8plkr76v385fhsx26qfa",
+          "den":"ukuji",
+          "name":"MNTA-KUJI",
+          "num":"MNTA"
+        },
+        {
+          "address":"kujira15t8gyt8zew4mkkg5u5w3rnk862jq5pqc858n9akagnharyrl9vfs68hh7j",
+          "den":"USDC",
+          "name":"WBTC-USDC",
+          "num":"WBTC"
+        },
+        {
+          "address":"kujira1x3rdas5j2vh9vz0vqjtnc5aa4elafuzgjvhz37gtsrz0944cup3qdzsyh6",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"SOL.wh-USK",
+          "num":"SOL.wh"
+        },
+        {
+          "address":"kujira1nm3yktzcgpnvwu6qpzqgl2ktyvlgsstc7ev849dd3ulaygw75mqqxvtnck",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"STARS-USK",
+          "num":"STARS"
+        },
+        {
+          "address":"kujira1ljcd9uy9az9ayhlrws268gkx5ezwtjh6a36p525myqpedfgdalgqmv4ttd",
+          "den":"MNTA",
+          "name":"ATOM-MNTA",
+          "num":"ATOM"
+        },
+        {
+          "address":"kujira1qw5hdcmcf4aq5xmnu6znscurvkgvhxfsyvhz3jvxhasxjwtk3l7sccwcs8",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"CMST-USK",
+          "num":"CMST"
+        },
+        {
+          "address":"kujira1ykrjmez7razkdfj695uhu5kuxcdxjgyatmzuz63ujrfddzcrrr8suzsxtk",
+          "den":"wETH.axl",
+          "name":"PEPE.axl-wETH.axl",
+          "num":"PEPE.axl"
+        },
+        {
+          "address":"kujira1u2gj9a6p07hse07p66jqnq7xchneecxrq032vl4z2z97ft2r0zeqx4hadf",
+          "den":"MNTA",
+          "name":"STRD-MNTA",
+          "num":"STRD"
+        },
+        {
+          "address":"kujira1fn0rr8dmda3wky2qg72cxlhfwavwxga0jxks6ugvl2qpgvjz3n5q7xx5mt",
+          "den":"MNTA",
+          "name":"DYM-MNTA",
+          "num":"DYM"
+        },
+        {
+          "address":"kujira16mnw6am32ecqacsgz2kf9gfy8sh4uqyv0246f3rxnjz4up9k462q34jck5",
+          "den":"USDC",
+          "name":"MNTA-USDC",
+          "num":"MNTA"
+        },
+        {
+          "address":"kujira172qjrk8g9l86w0shz4cc3e6rt5h9janaen4j4u6ze7xkjvjnaqfskwyyqm",
+          "den":"LUNA",
+          "name":"ampLUNA-LUNA",
+          "num":"ampLUNA"
+        },
+        {
+          "address":"kujira1ppr63x265m0sgqdhl2k23t8hmfcgrar85rxgq45uvctksr8w8hzsqwwdcq",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"AKT-USK",
+          "num":"AKT"
+        },
+        {
+          "address":"kujira1kjmu97hr6tvk6m30sjzfm8tj6kzxpprdfssa99jd675u90sfvtdsf36lu7",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"USDT.axl-USK",
+          "num":"USDT.axl"
+        },
+        {
+          "address":"kujira1cn922pcqrt4g2dr4va9vxk8h3w3jfxnxjqq2qp6zktjsehdzde6sz66um0",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"STRD-USK",
+          "num":"STRD"
+        },
+        {
+          "address":"kujira1zrazjc9mzht24tnkcfe09qr3xmakkanycuf5fsv3ywx4mq60fauqlzek2a",
+          "den":"USDC",
+          "name":"AKT-USDC",
+          "num":"AKT"
+        },
+        {
+          "address":"kujira1eggqn7e0cxe2j8jrxh72xqhzw8kzjnrhhlkgwj2w7k03skrssupqk8rg6u",
+          "den":"wBTC",
+          "name":"wBTC.axl-wBTC",
+          "num":"wBTC.axl"
+        },
+        {
+          "address":"kujira1athhh0uzz5a5x85suevama709avs8ecdndy5q2v98e5rw90d0avqx4pucp",
+          "den":"USDC",
+          "name":"INJ-USDC",
+          "num":"INJ"
+        },
+        {
+          "address":"kujira1qqlk2773dvj8cyv3ftnzvyrknq78yryghp3uyumnumaxu656yreszrdph0",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"ASTRO-USK",
+          "num":"ASTRO"
+        },
+        {
+          "address":"kujira1qxtd87qus6uzvqs4jv9r0j9ccd4yla42s6qag7y8fp7hhv68nzas6hqxgw",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"WINK-USK",
+          "num":"WINK"
+        },
+        {
+          "address":"kujira1qxk6c4g6svxa4hrhgcpzypguqh3dlrpf4kt5wl0c6e3u5hjk4x9qwdfphs",
+          "den":"MNTA",
+          "name":"wMATIC.axl-MNTA",
+          "num":"wMATIC.axl"
+        },
+        {
+          "address":"kujira1qwtjeaf0y6hn094gn3xprw7wknkl4egpkr7dqu3cljkev5ex4xfqf2h8uc",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"xASTRO-USK",
+          "num":"xASTRO"
+        },
+        {
+          "address":"kujira1qjxu65ucccpg8c5kac8ng6yxfqq85fluwd0p9nt74g2304qw8eyq930y7w",
+          "den":"axlUSDC.axl",
+          "name":"wAVAX.axl-axlUSDC.axl",
+          "num":"wAVAX.axl"
+        },
+        {
+          "address":"kujira1qj5jvay6f29dcgtm6v94sswe9mv5ktqm4gzc8fs248y3c4lme4lqvr05r0",
+          "den":"MNTA",
+          "name":"wBNB.axl-MNTA",
+          "num":"wBNB.axl"
+        },
+        {
+          "address":"kujira1qmy9hrwxdlzejgg62wsc8kr2yauqzsdztn7zspd546rzwcfrhefqkf40y7",
+          "den":"MNTA",
+          "name":"wAVAX.axl-MNTA",
+          "num":"wAVAX.axl"
+        },
+        {
+          "address":"kujira1q7p9wldxxvnqda4hx8w6caplqj33tfxne5efjamsp6ruhuk3knwqwjuhrn",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"PLANQ-USK",
+          "num":"PLANQ"
+        },
+        {
+          "address":"kujira1p2vmq7g8fghkeak0hz4qfgeskkd7zqp3vnj6m3sa0r6gp4dr37usmtgtej",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"REGEN-USK",
+          "num":"REGEN"
+        },
+        {
+          "address":"kujira1pw96huy6z02uk8hdpruk6g8u700dp8yxjhp46c24rwkzay2lfd3quqdum5",
+          "den":"USDC",
+          "name":"KUJI-USDC",
+          "num":"ukuji"
+        },
+        {
+          "address":"kujira1pwldj8n88f99wl5sykff9q7sl2settejutlr84mjysny9wfqgluqcp6fu4",
+          "den":"MNTA",
+          "name":"ampMNTA-MNTA",
+          "num":"ampMNTA"
+        },
+        {
+          "address":"kujira1phpdpsnrkfvqr5883p8jlqslknuc7ypfd78er5ajkfpd3cuy7hqs93a4n7",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"PLNK-USK",
+          "num":"PLNK"
+        },
+        {
+          "address":"kujira1zz74gvmq6ss3pg5vgahvx47ugpfzr80qu75l97lf2ggdgxq04ddqxkdzey",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"LUNA-USK",
+          "num":"LUNA"
+        },
+        {
+          "address":"kujira1zg4e37hz5hzlf8kmcaxjf85nyevk3qr2dp307lafdgst2928rghqed59ed",
+          "den":"USDC",
+          "name":"USDC.axl-USDC",
+          "num":"USDC.axl"
+        },
+        {
+          "address":"kujira1zf94p6srpmlk0d5p9pwpqqwztynd22mndqljqvral604k8jfcw4sw2y7kp",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"ARB-USK",
+          "num":"ARB"
+        },
+        {
+          "address":"kujira1zdf0zjz8grfhhe2x06k8f8xpnv04y90w06f4py7fjml4nmukn3yswk3ugc",
+          "den":"KUJI.axl",
+          "name":"wETH.axl-KUJI.axl",
+          "num":"wETH.axl"
+        },
+        {
+          "address":"kujira1zumrlzj7ffq0murckuzykgsvcn3xzyvn3e85fxjsymwyhezmkycqtq87zj",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"ACRE-USK",
+          "num":"ACRE"
+        },
+        {
+          "address":"kujira1z7quf5t6g7spjnu2qhcp2x2ksnz4zfut9k73uutpg2q95dd008fqsprtvl",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"JUNO-USK",
+          "num":"JUNO"
+        },
+        {
+          "address":"kujira1z7asfxkwv0t863rllul570eh5pf2zk07k3d86ag4vtghaue37l5s9epdvn",
+          "den":"USDC.axl",
+          "name":"JUNO-USDC.axl",
+          "num":"JUNO"
+        },
+        {
+          "address":"kujira1rpxf55u22q2tly9y8rgdrjgx9p52sus7jugaevj3hdt0z7sgvkcsyrhrv0",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"SCRT-USK",
+          "num":"SCRT"
+        },
+        {
+          "address":"kujira1rrnacml8zeqq3ve2t98r5x88t4uahahdk66y9qpcrjp9qxhnuvysv59zx8",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"wMATIC.axl-USK",
+          "num":"wMATIC.axl"
+        },
+        {
+          "address":"kujira1ryul6unmsnjccsugtempgdtly3gsdtu8af44yt5sqf4zpkgg7vjqkpxjjx",
+          "den":"ATOM",
+          "name":"rATOM-ATOM",
+          "num":"rATOM"
+        },
+        {
+          "address":"kujira1rtpn4nxkx7u5y4uf5lp4ywrhmnms07p8p8wc3pmw53hfv0lhyxdqlfhgrt",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"gPAXG.grv-USK",
+          "num":"gPAXG.grv"
+        },
+        {
+          "address":"kujira1rwx6w02alc4kaz7xpyg3rlxpjl4g63x5jq292mkxgg65zqpn5llq202vh5",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"USDC.axl-USK",
+          "num":"USDC.axl"
+        },
+        {
+          "address":"kujira1yy4pf6qwfcqwruxput6l72xwfz08jeku6esqljw5cqg7kud7pqkqdw9lm5",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"ANDR-USK",
+          "num":"ANDR"
+        },
+        {
+          "address":"kujira1yg8930mj8pk288lmkjex0qz85mj8wgtns5uzwyn2hs25pwdnw42skp0kur",
+          "den":"USDC.axl",
+          "name":"LUNA-USDC.axl",
+          "num":"LUNA"
+        },
+        {
+          "address":"kujira1y50nul39ql5sf42p67nrsy9j0luly2mvaxmlkmx6888pnzw66k6qc0gku9",
+          "den":"MNTA",
+          "name":"wBTC.axl-MNTA",
+          "num":"wBTC.axl"
+        },
+        {
+          "address":"kujira1y5k75yuygkr9wmpl3huy5spqktgq9w2ex3zndu0zw6l2n0mzf4asz7hdat",
+          "den":"MNTA",
+          "name":"SCRT-MNTA",
+          "num":"SCRT"
+        },
+        {
+          "address":"kujira1y4p6uwvd6d0qs8a8fljfd4jgd378u98wryjhz8ckc6wjrzfpmn3qqey2l9",
+          "den":"USDC",
+          "name":"wBTC.axl-USDC",
+          "num":"wBTC.axl"
+        },
+        {
+          "address":"kujira1y6p729vgha3mzk0jqpker38pxphqhw3fzv3wj8xpqysdwqqu74wsc7gfdx",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"JKL-USK",
+          "num":"JKL"
+        },
+        {
+          "address":"kujira1ymumcne9u6shlnzksqtujgpfj29d20cp7ncg44c2wqzzm9lzmn7q6ed0jh",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"RIO-USK",
+          "num":"RIO"
+        },
+        {
+          "address":"kujira1yugk2n5y5059yzr7yq938nwzkz9mjgfctunhjhf0jp8tgax7t2cqag6e8c",
+          "den":"USDC.axl",
+          "name":"stOSMO-USDC.axl",
+          "num":"stOSMO"
+        },
+        {
+          "address":"kujira1yum4v0v5l92jkxn8xpn9mjg7wuldk784ctg424ue8gqvdp88qzlqr2qp2j",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"ATOM-USK",
+          "num":"ATOM"
+        },
+        {
+          "address":"kujira19rmgf792tgl446fnyc4wjdj2t20jlt5t3wudxyuhfy2ccy67g0hsrt73d8",
+          "den":"MNTA",
+          "name":"WINK-MNTA",
+          "num":"WINK"
+        },
+        {
+          "address":"kujira19xhhd7ax09mjj3cy4k2zzztm79z2kzll03qk3wzjyj8kgmynfkyqsfa05j",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"NEWT-USK",
+          "num":"NEWT"
+        },
+        {
+          "address":"kujira193dzcmy7lwuj4eda3zpwwt9ejal00xva0vawcvhgsyyp5cfh6jyq66wfrf",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"KUJI-USK",
+          "num":"ukuji"
+        },
+        {
+          "address":"kujira19lne0pd4mz0f62532n233ctjefzznrgy2v94vljcc9ufz3dq6eusqtyv7f",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"DYM-USK",
+          "num":"DYM"
+        },
+        {
+          "address":"kujira1xqhakgvn3jeqfade0z4aufer9xylx7ft45fgyhg6z75mauhkjwks9cucyq",
+          "den":"LUNA",
+          "name":"KUJI-LUNA",
+          "num":"ukuji"
+        },
+        {
+          "address":"kujira1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3sl8nek6",
+          "den":"USDC.axl",
+          "name":"ATOM-USDC.axl",
+          "num":"ATOM"
+        },
+        {
+          "address":"kujira1x38mke7q0qut5lku4zrx7wgjrsj9jn3tffadegzzcsy9s5w5mdmqzzl0sn",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"WHALE-USK",
+          "num":"WHALE"
+        },
+        {
+          "address":"kujira1xcucyc9meurn53x6r3f0744che4qzrsu6mvxt48aesz8dur6f9dsxg82h3",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"SILK-USK",
+          "num":"SILK"
+        },
+        {
+          "address":"kujira1xut80d09q0tgtch8p0z4k5f88d3uvt8cvtzm5h3tu3tsy4jk9xlscem692",
+          "den":"USDC.axl",
+          "name":"USDT.axl-USDC.axl",
+          "num":"USDT.axl"
+        },
+        {
+          "address":"kujira18rd5fge3m8zvcw4rl94ztre2jra0srpv8d7t64aag4gzw7jkmzeqvx564r",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"stATOM-USK",
+          "num":"stATOM"
+        },
+        {
+          "address":"kujira18fwp2vx8r6lng67q8d3kqzm0sdzh5zrnma88e0qle5hn0wqp5maql760yd",
+          "den":"USDC.axl",
+          "name":"JKL-USDC.axl",
+          "num":"JKL"
+        },
+        {
+          "address":"kujira182nff4ttmvshn6yjlqj5czapfcav9434l2qzz8aahf5pxnyd33tsz30aw6",
+          "den":"USDC.axl",
+          "name":"EVMOS-USDC.axl",
+          "num":"EVMOS"
+        },
+        {
+          "address":"kujira18vzzgwgc4c7mehenjllxvsnydg3gch0a63pedxl4ldrr6gexvyfqk7kupd",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"NTRN-USK",
+          "num":"NTRN"
+        },
+        {
+          "address":"kujira18v47nqmhvejx3vc498pantg8vr435xa0rt6x0m6kzhp6yuqmcp8s4x8j2c",
+          "den":"ATOM",
+          "name":"KUJI-ATOM",
+          "num":"ukuji"
+        },
+        {
+          "address":"kujira180qesrskvljsvvkhvlkrwvyvu5hx03jhx76lvwxveq86at4ttqxq259wz8",
+          "den":"MNTA",
+          "name":"UMEE-MNTA",
+          "num":"UMEE"
+        },
+        {
+          "address":"kujira18n906dxsppexmt45etwdujzc6knxps5nnnmw5232hkj5x3qz8s3srzey6s",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"ROCK-USK",
+          "num":"ROCK"
+        },
+        {
+          "address":"kujira1865zmuchjd0g0xr2q5n6hm747s8xju5k8h6mympk4vmqefkuy3hqc66tcw",
+          "den":"MNTA",
+          "name":"WHALE-MNTA",
+          "num":"WHALE"
+        },
+        {
+          "address":"kujira18lm235jzuh4t7hh5z8lqyz08dmz67magj8z0fc4a0vn6c0hzk0es3r4glx",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"DAI.axl-USK",
+          "num":"DAI.axl"
+        },
+        {
+          "address":"kujira1gvfjvm09gunj9qkygvzr93ld7hux9nwa9k2t8lug8g46p4x8vt0q3xhu06",
+          "den":"stATOM",
+          "name":"KUJI-stATOM",
+          "num":"ukuji"
+        },
+        {
+          "address":"kujira1gl8js9zn7h9u2h37fx7qg8xy65jrk9t4zpa6s7j5hdlanud2uwxshqq67m",
+          "den":"ATOM",
+          "name":"LP KUJI-ATOM-ATOM",
+          "num":"LP KUJI-ATOM"
+        },
+        {
+          "address":"kujira1fphguznhazgqdlr9mpfh6nmn3vjjr73ksz3ukznv6q7s9ndfq2cs8vhapj",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"wAVAX.axl-USK",
+          "num":"wAVAX.axl"
+        },
+        {
+          "address":"kujira1ff9pnz3ekflj6vkyk2taf4tvvjh4a8fp8hetw3dc59xu8ywl8tmstcf9de",
+          "den":"MNTA",
+          "name":"NSTK-MNTA",
+          "num":"NSTK"
+        },
+        {
+          "address":"kujira1fkwjqyfdyktgu5f59jpwhvl23zh8aav7f98ml9quly62jx2sehysqa4unf",
+          "den":"USDC.axl",
+          "name":"SCRT-USDC.axl",
+          "num":"SCRT"
+        },
+        {
+          "address":"kujira12p30cr4gstmp2yucwxtaq92turrzsxxar8upz3rhmfjxh6gdgk4s5vsyse",
+          "den":"USDC.axl",
+          "name":"PAXG.grv-USDC.axl",
+          "num":"PAXG.grv"
+        },
+        {
+          "address":"kujira12zjpumtfh88k6s2s8k4wks37ezr2c3zeha5xx6qpd65e5ehz50nq0afvrv",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"LINK.axl-USK",
+          "num":"LINK.axl"
+        },
+        {
+          "address":"kujira12zc52j25xac565t297rmd3huj8zh62usrecy66rzxnsf9mchaepqnwx3cg",
+          "den":"MNTA",
+          "name":"OSMO-MNTA",
+          "num":"OSMO"
+        },
+        {
+          "address":"kujira12wzlqqly5wcchty6ajptlk85mga4gjpv3afvxtg0n085lc3as2fqxq6kwz",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"erc20/tether/usdt-USK",
+          "num":"erc20/tether/usdt"
+        },
+        {
+          "address":"kujira12jdezs3kk6y04q3fnl7kq5567pcw0zfr7j0yfsxjqgggdkktut9s2gm7cm",
+          "den":"USDC.axl",
+          "name":"wBTC.axl-USDC.axl",
+          "num":"wBTC.axl"
+        },
+        {
+          "address":"kujira1tgd479qm2cu30yr4568l23aaz0p2wcr979wx3z7wlsgcc5fj6rxshc2uwx",
+          "den":"MNTA",
+          "name":"wTAO.grv-MNTA",
+          "num":"wTAO.grv"
+        },
+        {
+          "address":"kujira1tdad4e3c6qz6htdha4wg4ta6l86chnpyy22rfm60e6luj4wv2casjsrtj0",
+          "den":"MNTA",
+          "name":"SOL.wh-MNTA",
+          "num":"SOL.wh"
+        },
+        {
+          "address":"kujira1t0jngsuumhz46krzu8lpyu9ugcn67s3thrlc739qzyrjax25nsmsjf0d7r",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"CRBRUS-USK",
+          "num":"CRBRUS"
+        },
+        {
+          "address":"kujira1tnnvtvere0pwz0uupy4crl3dv6yszte9nqms4fwmfhj3e2yl477sa0frks",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"stOSMO-USK",
+          "num":"stOSMO"
+        },
+        {
+          "address":"kujira1te7w4e9w0gqakaxhakqs2k2gqmtnfgx36qh9zadh2yxl750c369qfu7uxl",
+          "den":"INJ",
+          "name":"stINJ-INJ",
+          "num":"stINJ"
+        },
+        {
+          "address":"kujira1vpvt27kwaasyfxyd9lkfu3xlm3axmayg40z8reas7l7nk659kcqsgywtdv",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"MNTL-USK",
+          "num":"MNTL"
+        },
+        {
+          "address":"kujira1v8kh6mqxq7awcvl936xeyzv8fnmdkd3yxggvkyek5d0ecut4a6zs0larj2",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"MARS-USK",
+          "num":"MARS"
+        },
+        {
+          "address":"kujira1v8lkqws3gd6npr0rdk9ch54amh9guas86r4u62jq27hee88lryfsxwrvlk",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"FURY.legacy-USK",
+          "num":"FURY.legacy"
+        },
+        {
+          "address":"kujira1vdv74x0w4mq2v57r4mydps89jw4wsrqtrxez3tylzqwmy972a9fssy5e3y",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"SHD-USK",
+          "num":"SHD"
+        },
+        {
+          "address":"kujira1vwr998s2mmvqa0t2tlfayvv5uzsl7t4syxd7a94qdgstfy4720rsa3n9yp",
+          "den":"MNTA",
+          "name":"TIA-MNTA",
+          "num":"TIA"
+        },
+        {
+          "address":"kujira1vs6ew8y2tlugfe5a26mqk3fr0tspnljgkvdt3rfrquggsksc860qnucqvp",
+          "den":"MNTA",
+          "name":"UNI.axl-MNTA",
+          "num":"UNI.axl"
+        },
+        {
+          "address":"kujira1vllmvr0ylegpgg34y727kmys4yy3kjjnwj8xt3j22mdc5u4z7egs5d0sg8",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"ROAR-USK",
+          "num":"ROAR"
+        },
+        {
+          "address":"kujira1dftyn07g8nwjw6s58y8kng8exwn6rdw3kray207mkejg4aqhpjrsvk4vvw",
+          "den":"MNTA",
+          "name":"LINK.axl-MNTA",
+          "num":"LINK.axl"
+        },
+        {
+          "address":"kujira1dfafpr32hrrue43373gvnjs93gzdyuqh6rcjv23scfztu354fxdqhzvfrv",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"ARCH-USK",
+          "num":"ARCH"
+        },
+        {
+          "address":"kujira1dtaqwlmzlk3jku5un6h6rfunttmwsqnfz7evvdf4pwr0wypsl68q49aaud",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"AXL-USK",
+          "num":"AXL"
+        },
+        {
+          "address":"kujira1ddeadmhum3umygv84frhc87gl2grzjmx9x8fuhjts7zqwuc39xuq53w3d8",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"INJ-USK",
+          "num":"INJ"
+        },
+        {
+          "address":"kujira1dsmm4q4kgs0nfsryrmlv7wq2dxp6uzruzqalc5xp30ztlmplgm7qms2qsa",
+          "den":"MNTA",
+          "name":"wFTM.axl-MNTA",
+          "num":"wFTM.axl"
+        },
+        {
+          "address":"kujira1d6ft0x389cx8daaq6a5vcy2qr7x7gf5strp6vy4vusjwewep89lskyu6mc",
+          "den":"MNTA",
+          "name":"MARS-MNTA",
+          "num":"MARS"
+        },
+        {
+          "address":"kujira1damvkj2zy58zcnvwl7q2qnz353ksk57dva7lhuznachwwut92ehs5y93g8",
+          "den":"USDC",
+          "name":"wETH.axl-USDC",
+          "num":"wETH.axl"
+        },
+        {
+          "address":"kujira1w2l4w5p66l5t2nmrmsvz7k4cu50s7e8dc6h59gcxsnmp2tgy7q7s5lux8a",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"OSMO-USK",
+          "num":"OSMO"
+        },
+        {
+          "address":"kujira1ws9w7wl68prspv3rut3plv8249rm0ea0kk335swye3sl2slld4lqdmc0lv",
+          "den":"USDC.axl",
+          "name":"MNTA-USDC.axl",
+          "num":"MNTA"
+        },
+        {
+          "address":"kujira1w4t2qpwvhyhz0g2mwgqjzgsw63dcy5hkfch0tgr8xj9qjcsauq8q5x0zxz",
+          "den":"USDC.axl",
+          "name":"DOT.axl-USDC.axl",
+          "num":"DOT.axl"
+        },
+        {
+          "address":"kujira1wckallump2k4284pt5wqg63a8prr205y532ym3850l82k75yzems5mfnkj",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"SOMM-USK",
+          "num":"SOMM"
+        },
+        {
+          "address":"kujira1w6gpsfn55ufh3g3pf6qjrdhfj6rp09zqmruvgvzupkl39mtlpcdqw2ys7e",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"FUZN-USK",
+          "num":"FUZN"
+        },
+        {
+          "address":"kujira1w60xupgqzc0xvhy58tray0yc6xm3jc049k6uvnpwscnj368p2vjq0949ee",
+          "den":"USDC",
+          "name":"DYM-USDC",
+          "num":"DYM"
+        },
+        {
+          "address":"kujira10fqy0npt7djm8lg847v9rqlng88kqfdvl8tyt4ge204wf52sy68qwmj07l",
+          "den":"USDC.axl",
+          "name":"LOOP-USDC.axl",
+          "num":"LOOP"
+        },
+        {
+          "address":"kujira10297dc57a26q48gzdt6rkhuppg403l9c008qt6yuud986wertscsm0c0q6",
+          "den":"MNTA",
+          "name":"CHEQ-MNTA",
+          "num":"CHEQ"
+        },
+        {
+          "address":"kujira10vkk8ulf3rvfuzlfpqflklr2zkq6586pl9amcsafp2s6t4j7qn7seemml3",
+          "den":"WHALE",
+          "name":"ampWHALE-WHALE",
+          "num":"ampWHALE"
+        },
+        {
+          "address":"kujira10jc7amjc82lp462pgn84fw0vaah0g8p7l2vxsedh8e7ergsrjmgsakny9e",
+          "den":"MNTA",
+          "name":"DOT.axl-MNTA",
+          "num":"DOT.axl"
+        },
+        {
+          "address":"kujira10j648ftg2g8p5vhgsu5kzfh6d907vpkrn0a5l3qch479eqy2qssqm905c4",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"CRO-USK",
+          "num":"CRO"
+        },
+        {
+          "address":"kujira10lzmqlvey89gwd4jz8aq3s4xdllk2k56yj45cex9s86v8g7nkpmq24djj4",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"LUNC-USK",
+          "num":"LUNC"
+        },
+        {
+          "address":"kujira1sr2hf68nc8a8f2e42tsjf3zmsgjkl4jmctszdzxes0whyk2tzn5sd3avg7",
+          "den":"MNTA",
+          "name":"yieldETH.axl-MNTA",
+          "num":"yieldETH.axl"
+        },
+        {
+          "address":"kujira1sgahmu7ld4vyllf69y94xa2fsfpcr3u5qshdxuhps62p8579843s9hqfm0",
+          "den":"MNTA",
+          "name":"JUNO-MNTA",
+          "num":"JUNO"
+        },
+        {
+          "address":"kujira1sse6a00arh9dalzsyrd3q825dsn2zmrag0u4qx8q0dyks4ftnxyqrj0xds",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"local-USK",
+          "num":"local"
+        },
+        {
+          "address":"kujira1sk09vwsdayqmvl8pmzju0jmrx4rvdlrsv9jqf47tf8ajpj870svs0z4gyd",
+          "den":"MNTA",
+          "name":"FUZN-MNTA",
+          "num":"FUZN"
+        },
+        {
+          "address":"kujira1smam2ygq2s8u7v2l5u8jdugqx9dd324xe4gnecc6duh5lks8g33q7mjpvl",
+          "den":"wETH.axl",
+          "name":"yieldETH.axl-wETH.axl",
+          "num":"yieldETH.axl"
+        },
+        {
+          "address":"kujira1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsqq4jjh",
+          "den":"USDC.axl",
+          "name":"wETH.axl-USDC.axl",
+          "num":"wETH.axl"
+        },
+        {
+          "address":"kujira13xyuyw93pv6t7c4h248tc8t6kgu874v5qasmjfzqjfjhfp6hawlse5u5tz",
+          "den":"MNTA",
+          "name":"wETH.axl-MNTA",
+          "num":"wETH.axl"
+        },
+        {
+          "address":"kujira1j0ux6qjs7z3alcfrmhz6erzkz4y68n0qpr38qv6f3ju2h0sh474qdmq397",
+          "den":"MNTA",
+          "name":"PAXG.grv-MNTA",
+          "num":"PAXG.grv"
+        },
+        {
+          "address":"kujira1jkte0pytr85qg0whmgux3vmz9ehmh82w40h8gaqeg435fnkyfxqq5m32qy",
+          "den":"USDC.axl",
+          "name":"STARS-USDC.axl",
+          "num":"STARS"
+        },
+        {
+          "address":"kujira1jk3fnks9ha3hwzl63qzz30c26nckpcqnawdxw4lj9x70wflra69q9ndawk",
+          "den":"MNTA",
+          "name":"DYDX-MNTA",
+          "num":"DYDX"
+        },
+        {
+          "address":"kujira1jlzw6xal0n2c580g3wxs09tjhlzdht9y8dgszq3tupf8fhl7xjus7ep7ap",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"DOT.axl-USK",
+          "num":"DOT.axl"
+        },
+        {
+          "address":"kujira1jlyyyg0m649v75nqzm40jfdmjar9sf7rh3qnuz8yqa4345s9tqvqhxwxjq",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"GRAV-USK",
+          "num":"GRAV"
+        },
+        {
+          "address":"kujira1npa6umexukr68g6gd0mx6crlxahgc6fpz6g0xr6gfq06zk50dj7qtvcfyg",
+          "den":"MNTA",
+          "name":"EVMOS-MNTA",
+          "num":"EVMOS"
+        },
+        {
+          "address":"kujira1nx5lqc2j4w0ak5dxevj82lar5kunxwj5yamr39xqfazmkksx4f2sksf0hz",
+          "den":"MNTA",
+          "name":"SOMM-MNTA",
+          "num":"SOMM"
+        },
+        {
+          "address":"kujira1n2xz4et7gpge8e6dml2z2n8pqa944gz4l3yvhtt7avr5dah0n3rs5jzmvh",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"TORI-USK",
+          "num":"TORI"
+        },
+        {
+          "address":"kujira1nswv58h3acql85587rkusqx3zn7k9qx3a3je8wqd3xnw39erpwnsddsm8z",
+          "den":"USDC",
+          "name":"AQLA-USDC",
+          "num":"AQLA"
+        },
+        {
+          "address":"kujira1nj62pjqhyqw52f2j6247qlsdtrugrnjlr3f5u7fe3xckrsuckfjssut55y",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"USTC-USK",
+          "num":"USTC"
+        },
+        {
+          "address":"kujira1nu8kef49y0pdrkphtkt857tgtt0pe8nr8ms0pnp6lylrav9jq2asmjljhe",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"CRE-USK",
+          "num":"CRE"
+        },
+        {
+          "address":"kujira1nav56swr5hlxfnrgu9y8jxqhxl48pc5q7pvw2ujan2hlej527vas4mtpmd",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"FURY-USK",
+          "num":"FURY"
+        },
+        {
+          "address":"kujira15xmhc4u5lnp8pq46wvlvq6qwrmnrpvaxny7gsdqmase8sqa4v7kqp6sgf3",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"RAC-USK",
+          "num":"RAC"
+        },
+        {
+          "address":"kujira158zzjcvkz7r3j5hueurcw22qrjerqw4dtrzlalztr7whjykjwvrsrahdnq",
+          "den":"ATOM",
+          "name":"stATOM-ATOM",
+          "num":"stATOM"
+        },
+        {
+          "address":"kujira15v0nkra9zn84p3jydlu3grgd40cwe2uqnzs5h6jm28pju4vexeyqdekym9",
+          "den":"ukuji",
+          "name":"JKL-KUJI",
+          "num":"JKL"
+        },
+        {
+          "address":"kujira1538ukswznmuek3hfv7mcxem9hjqz8sa4ypl2ul0zncu3tdgfvwmq8pxkwp",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"wTAO.grv-USK",
+          "num":"wTAO.grv"
+        },
+        {
+          "address":"kujira15a657mgszm30vdhytpmfslcyc4cztn5lsuv9rxzwdqmuwgd8znps8l3yy2",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"USDC-USK",
+          "num":"USDC"
+        },
+        {
+          "address":"kujira15lr6627jahfxgdc53mup86md8jda6xevzsd5nlp39v2fpt3ymv6s70wv2p",
+          "den":"ukuji",
+          "name":"TORI-KUJI",
+          "num":"TORI"
+        },
+        {
+          "address":"kujira14rrh06m6rm699psw4dly88n7whqjsustqzcj23rwvmy5egu4vd8qm99rcx",
+          "den":"OSMO",
+          "name":"stOSMO-OSMO",
+          "num":"stOSMO"
+        },
+        {
+          "address":"kujira149m52kn7nvsg5nftvv4fh85scsavpdfxp5nr7zasz97dum89dp5qevttd9",
+          "den":"USDC.axl",
+          "name":"MARS-USDC.axl",
+          "num":"MARS"
+        },
+        {
+          "address":"kujira14wsrem89304kpkl6d0j58dl6479eekwt047ccs0qzv9f60w80wzs8rjq4j",
+          "den":"ukuji",
+          "name":"qcKUJI-KUJI",
+          "num":"qcKUJI"
+        },
+        {
+          "address":"kujira140kylj0uerrqtlr0tts7aqg79ckzjkaex9v4wxwystsv8kxqyhzqrqgtps",
+          "den":"USDC",
+          "name":"ATOM-USDC",
+          "num":"ATOM"
+        },
+        {
+          "address":"kujira140mxwk6w70yhrgumc0fv62p6aptgwx8t3eh9v08nq252dc5ur6qsyw6gg5",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"wstETH.axl-USK",
+          "num":"wstETH.axl"
+        },
+        {
+          "address":"kujira14u8ynhj7d8h2379yqj5q2ma0xxpvfjlrpauhzxgnj40ejq953mlsugux8d",
+          "den":"MNTA",
+          "name":"SHD-MNTA",
+          "num":"SHD"
+        },
+        {
+          "address":"kujira1krepsjxnpesa5u2amklew60r6zgtrmt9h2ljx8dnzljp0wxcstnqxfy0tk",
+          "den":"MNTA",
+          "name":"AKT-MNTA",
+          "num":"AKT"
+        },
+        {
+          "address":"kujira1ky9kv2m4dnykm90d0lj5089k4efttgfpx34zyvkklxnew48c522sggqjsg",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"wFTM.axl-USK",
+          "num":"wFTM.axl"
+        },
+        {
+          "address":"kujira1ky0v9x7rnuht2j327rlrhkcs37capvrag48qmgs5uxg0356h89kqgn55rp",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"ODIN-USK",
+          "num":"ODIN"
+        },
+        {
+          "address":"kujira1kt0jxlr5fkx3xepymxav5c3h8sjnmutp3za2e6r5k9pgsta34trq8emzqj",
+          "den":"USDC.axl",
+          "name":"NTRN-USDC.axl",
+          "num":"NTRN"
+        },
+        {
+          "address":"kujira1kndyfwlj97csglyk66gvfug7he202sg8hf6zu2vzakzkyu2fttpqnr7wxt",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"sDAI.grv-USK",
+          "num":"sDAI.grv"
+        },
+        {
+          "address":"kujira1kmw6fk5p7an27u8f3er08xrwvzlehczymgshkqxzfrxyrfleu2eqxykaln",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"RAC.legacy-USK",
+          "num":"RAC.legacy"
+        },
+        {
+          "address":"kujira1k7rg9vscg2uldw6868mecryxhlze5e3f4z0f00295ddu7cz3l4ws4d9dfj",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"LOOP-USK",
+          "num":"LOOP"
+        },
+        {
+          "address":"kujira1hyqkqujpy4tk4ypn22avk809vqse3evp2vnxwcaf3y8rcs4clnrq09vcre",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"UNI.axl-USK",
+          "num":"UNI.axl"
+        },
+        {
+          "address":"kujira1hf44at7dqewrn3ssa392d9p8nh5mr538u59gqsukdza35663hlestqr29e",
+          "den":"MNTA",
+          "name":"wstETH.axl-MNTA",
+          "num":"wstETH.axl"
+        },
+        {
+          "address":"kujira1hs95lgvuy0p6jn4v7js5x8plfdqw867lsuh5xv6d2ua20jprkgesw2pujt",
+          "den":"ukuji",
+          "name":"LP KUJI-ATOM-KUJI",
+          "num":"LP KUJI-ATOM"
+        },
+        {
+          "address":"kujira1hsdzhyvuc2z3f8d3yae84uk62d69vk68vxgudkun7gccz6hvrvfq0vx6fd",
+          "den":"MNTA",
+          "name":"STARS-MNTA",
+          "num":"STARS"
+        },
+        {
+          "address":"kujira1hcvm4thkc0mq55cjzttp0fmh6gu5hzrfm4trgwpkm38nmd63tu0qha647q",
+          "den":"MNTA",
+          "name":"NTRN-MNTA",
+          "num":"NTRN"
+        },
+        {
+          "address":"kujira1hulx7cgvpfcvg83wk5h96sedqgn72n026w6nl47uht554xhvj9nsra5j5u",
+          "den":"OSMO",
+          "name":"ATOM-OSMO",
+          "num":"ATOM"
+        },
+        {
+          "address":"kujira1h7eenquygffwsmc8csrlx88zcddwx0aqspq3x2dsl20lwk4r9n2q9t86ht",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"CMDX-USK",
+          "num":"CMDX"
+        },
+        {
+          "address":"kujira1hl697ktns2kpxhcmxgpjsuyp44gw5ta35whm04u8tfrfzm2acuwqut6xlv",
+          "den":"ukuji",
+          "name":"LVN-KUJI",
+          "num":"LVN"
+        },
+        {
+          "address":"kujira1cxvcx9e0se7xg7xgrx806kd0g0x4ugc6weg4nur8fuq5m33q4ckqu4j56e",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"GLTO-USK",
+          "num":"GLTO"
+        },
+        {
+          "address":"kujira1cvaq8m0l4gjd4jhdmk0tvyqtghx3pwc236pyk8dtg3ls3spl8daqsup0m8",
+          "den":"USDC",
+          "name":"TIA-USDC",
+          "num":"TIA"
+        },
+        {
+          "address":"kujira1cduudfszcm9slm8qxlaqvnpzg2u0hkus94fe3pwt9x446dtw6eeql8ualz",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"SHD.legacy-USK",
+          "num":"SHD.legacy"
+        },
+        {
+          "address":"kujira1c5vyq4k5cs2jh2wly5na2rgm29qf7j2wspye8masrh7szaqeev3sac4z9d",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"TIA-USK",
+          "num":"TIA"
+        },
+        {
+          "address":"kujira1e8z7d334ngww7lnqaczlcrjpwg9hc5ggcptkk7nvc7ld4tem6dgsm9h336",
+          "den":"ATOM",
+          "name":"FRNZ-ATOM",
+          "num":"FRNZ"
+        },
+        {
+          "address":"kujira1e2dqf7u5hdle0ypsqek3v5tv07dwf6czlqsdsqj86udjkz4xc5uqzwqvqn",
+          "den":"wBTC.axl",
+          "name":"nBTC-wBTC.axl",
+          "num":"nBTC"
+        },
+        {
+          "address":"kujira1ehwsdvgs3chpxuexktymjmmjj68m3h4q67p9vjj9rrgjqycc3gtsfzej24",
+          "den":"wETH.axl",
+          "name":"wstETH.axl-wETH.axl",
+          "num":"wstETH.axl"
+        },
+        {
+          "address":"kujira16rslk5prdzfhkjseuhgpqvwlgrt34gey88cvk4lx7yckvcmathlqwct5dh",
+          "den":"MNTA",
+          "name":"LVN-MNTA",
+          "num":"LVN"
+        },
+        {
+          "address":"kujira16y344e8ryydmeu2g8yyfznq79j7jfnar4p59ngpvaazcj83jzsms6tju67",
+          "den":"USDC.axl",
+          "name":"CMDX-USDC.axl",
+          "num":"CMDX"
+        },
+        {
+          "address":"kujira16ggpql9mflavar4hxuprfpgld4p5e47wd4mevvj40tll6caqkkdsc8knug",
+          "den":"MNTA",
+          "name":"ASTRO-MNTA",
+          "num":"ASTRO"
+        },
+        {
+          "address":"kujira16f84qasz2nw09cy25nlzxnzxyrnhvvygym74869y5q83pev9rhdsr7emra",
+          "den":"stOSMO",
+          "name":"KUJI-stOSMO",
+          "num":"ukuji"
+        },
+        {
+          "address":"kujira1625a0ks8ceawxsu2am5xxpwtej87h0t3hguqu4rxuq37vgn6lnqsrrqkq0",
+          "den":"stATOM",
+          "name":"stOSMO-stATOM",
+          "num":"stOSMO"
+        },
+        {
+          "address":"kujira1642dp8q7gzm5g5csdz2k676rc5zqfka4hfnas9ffydffp0saspts0e9zgp",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"CNTO-USK",
+          "num":"CNTO"
+        },
+        {
+          "address":"kujira1mdmynnjlyq9dptwcfad48pcg0wcnenm78lsq9zu0yfczrz4s9xmqjpsvx0",
+          "den":"MNTA",
+          "name":"nBTC-MNTA",
+          "num":"nBTC"
+        },
+        {
+          "address":"kujira1m7jfsvnsa7k2v6vaettc86tlvrzjpn96dr2pyfd7pcf0ze9gnccsv7eh6s",
+          "den":"USDC",
+          "name":"USDC.grv-USDC",
+          "num":"USDC.grv"
+        },
+        {
+          "address":"kujira1uvqk5vj9vn4gjemrp0myz4ku49aaemulgaqw7pfe0nuvfwp3gukq64r3ws",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"ampLUNA-USK",
+          "num":"ampLUNA"
+        },
+        {
+          "address":"kujira1ujsr2ge7dr723kse7thjv2rm3k7dkmjaxqzdh8qkcnx5gqz57jsqxy4ker",
+          "den":"MNTA",
+          "name":"qcMNTA-MNTA",
+          "num":"qcMNTA"
+        },
+        {
+          "address":"kujira1uau4ctnpfze4qqljqgup3watfg9yvmkgr7gevzgv27g30yx56fvsr6dkqx",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"FLIX-USK",
+          "num":"FLIX"
+        },
+        {
+          "address":"kujira1ulyrqqtx9vqsk92805jk7xxwz77lszmm2f548juyced96tj4lg7qugewsf",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"wBTC.axl-USK",
+          "num":"wBTC.axl"
+        },
+        {
+          "address":"kujira1ullqzk95uh0derdqpp8e5f4ukdun00xdal486zmjeeqsfhefgd0qh0qndl",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"DVPN-USK",
+          "num":"DVPN"
+        },
+        {
+          "address":"kujira1aqnmhyu37ynf8pm0fedtykzf3clk25ecc0p23cce2d5dc59eteeqgrg6tv",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"SWTH-USK",
+          "num":"SWTH"
+        },
+        {
+          "address":"kujira1apkgj87fgfsq84swvkyfaemrq7t4deuh60887lek0hkgdjh5fj0qaz7fhx",
+          "den":"USDC.axl",
+          "name":"wBNB.axl-USDC.axl",
+          "num":"wBNB.axl"
+        },
+        {
+          "address":"kujira1axgntljzx0sjj900rvaa6e86xzgggklksqvyh9zjjw2rnxmvy8mqrgcuc5",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"wBTC-USK",
+          "num":"wBTC"
+        },
+        {
+          "address":"kujira1a0fyanyqm496fpgneqawhlsug6uqfvqg2epnw39q0jdenw3zs8zqsjhdr0",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"wBNB.axl-USK",
+          "num":"wBNB.axl"
+        },
+        {
+          "address":"kujira1auhjl9lcwtke3h3qqkxmtmumx7gsrxl7f80d9cdljg9w8ud23shqjzzqez",
+          "den":"MNTA",
+          "name":"LUNA-MNTA",
+          "num":"LUNA"
+        },
+        {
+          "address":"kujira1aakfpghcanxtc45gpqlx8j3rq0zcpyf49qmhm9mdjrfx036h4z5sfmexun",
+          "den":"USDC.axl",
+          "name":"OSMO-USDC.axl",
+          "num":"OSMO"
+        },
+        {
+          "address":"kujira17qp8g5n5wwelrsnfdakrv0p550nzg72agpcz5t0ea6thlqd300hquxljcc",
+          "den":"USDC.axl",
+          "name":"wTAO.grv-USDC.axl",
+          "num":"wTAO.grv"
+        },
+        {
+          "address":"kujira17r5u5r9gl3p9lql7p4dhdcffnv2z0f4xxafvgl8wnhw8qeez4x6q9zflp7",
+          "den":"MNTA",
+          "name":"AXL-MNTA",
+          "num":"AXL"
+        },
+        {
+          "address":"kujira17f2lrmsrgd5xfhxga0tkhr7d8zz5xftxvwzqwehxrndj4xzaazusnh9klt",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"nBTC-USK",
+          "num":"nBTC"
+        },
+        {
+          "address":"kujira17t9w0xlnukuy7pw6fzkr7gd3pdun9zma0hzqaueqszskw2lr95yqfqnynt",
+          "den":"ukuji",
+          "name":"wBTC.axl-KUJI",
+          "num":"wBTC.axl"
+        },
+        {
+          "address":"kujira17v40udkwtm9tt2wt73ejj6xh9x4ts8at6zv6nhmusdj4x6ffnl2qpep73h",
+          "den":"LOCAL",
+          "name":"KUJI-LOCAL",
+          "num":"ukuji"
+        },
+        {
+          "address":"kujira17vegtydr8ktnykpeyfazn9ftutas6l77dmsrw7dp8mmy3kz7gmwqycy5m5",
+          "den":"ukuji",
+          "name":"SAYVE-KUJI",
+          "num":"SAYVE"
+        },
+        {
+          "address":"kujira17w9r23r8v8r7z5lphwj99296fhlye9ej5nq3hlqw554u63m88avspdl9tc",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"wETH.axl-USK",
+          "num":"wETH.axl"
+        },
+        {
+          "address":"kujira17356flrg56cjs7ardg0c6jpufwyeafegss6l4asza4chrr0ne7aqfesynu",
+          "den":"MNTA",
+          "name":"INJ-MNTA",
+          "num":"INJ"
+        },
+        {
+          "address":"kujira17mw2jvfygdlymat3pek2auxhcdx05uqldh7ue9ehgmf4g946feasmymw20",
+          "den":"MNTA",
+          "name":"ARB-MNTA",
+          "num":"ARB"
+        },
+        {
+          "address":"kujira1l2x5c2fjjnw9uhrfhtme9snw3tzs4jt8cm0q2ysqssx6zskxatesjm7w7f",
+          "den":"MNTA",
+          "name":"stATOM-MNTA",
+          "num":"stATOM"
+        },
+        {
+          "address":"kujira1lwfn688a2zxvq939qrspv4jm48rrzjscl4kvtqx99vmzkv2xceqs7qds9y",
+          "den":"MNTA",
+          "name":"CRO-MNTA",
+          "num":"CRO"
+        },
+        {
+          "address":"kujira1lse59wt7a5yksdd08mennt299katjkfzdhmh8hvck8ln08jktcmsxrnh8s",
+          "den":"ukuji",
+          "name":"ampKUJI-KUJI",
+          "num":"ampKUJI"
+        },
+        {
+          "address":"kujira1lm6s9a3773m065lls046xc7cpd34h30tz378t32czyrkjrjn4ufsdwhr5n",
+          "den":"factory/kujira1r85reqy6h0lu02vyz0hnzhv5whsns55gdt4w0d7ft87utzk7u0wqr4ssll/uusk",
+          "name":"NEOK-USK",
+          "num":"NEOK"
+        },
+        {
+          "address":"kujira19m0dg0ggvpv8js3gt0jx04r6rx7ru9x2ra5v0mwhmc8zlk6vngxsj9r4qd",
+          "den":"USDC",
+          "name":"NAMI-USDC",
+          "num":"NAMI"
+        }
+      ]
+    },
+    {
+      "name": "Usk",
+      "contracts": [
+        {
+          "address": "kujira1f2jt3f9gzajp5uupeq6xm20h90uzy6l8klvrx52ujaznc8xu8d7s6av27t",
+          "name": "wBNB.axl"
+        },
+        {
+          "address": "kujira1eydneup86kyhew5zqt5r7tkxefr3w5qcsn3ssrpcw9hm4npt3wmqa7as3u",
+          "name": "DOT.axl"
+        },
+        {
+          "address": "kujira1fjews4jcm2yx7una77ds7jjjzlx5vgsessguve8jd8v5rc4cgw9s8rlff8",
+          "name": "wETH.axl"
+        },
+        {
+          "address": "kujira1r80rh4t7zrlt8d6da4k8xptwywuv39esnt4ax7p7ca7ga7646xssrcu5uf",
+          "name": "LUNA"
+        },
+        {
+          "address": "kujira1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2smfdslf",
+          "name": "ATOM"
+        },
+        {
+          "address": "kujira1twc28l5njc07xuxrs85yahy44y9lw5euwa7kpajc2zdh98w6uyksvjvruq",
+          "name": "PAXG.grv"
+        },
+        {
+          "address": "kujira19kl9ma0u7e9vdhw54mjahh052hcdwzpxmm840phffrff7v3perjsqxfajc",
+          "name": "stATOM"
+        },
+        {
+          "address": "kujira1x5yjm80asepzk5w8gaswux6vul7pgpjl90q3j58xzjajls7s4kjq3vnzy9",
+          "name": "stOSMO"
+        },
+        {
+          "address": "kujira1wgxks9jwla3q6axpk0vjg89ujvet9t94dd0xtqueqjx59g46e4zq4mvd9a",
+          "name": "ARB.axl"
+        },
+        {
+          "address": "kujira1f6jl29tsrzevdluc74kqzs7v2mrkc86sq2cxd4v4wr7y6hl8qggswnwndn",
+          "name": "wBTC.axl"
+        },
+        {
+          "address": "kujira1zc3a6ncr4lajr9du6chuxwef34l8ppj9h8x0yc3fslkk82da9m2sajlmv2",
+          "name": "wMATIC.axl"
+        },
+        {
+          "address": "kujira1mjj8u6c5a0lj6d2ee2ayd5eehwu2ekpjgghqjwaqtzekx5vd8ngq8nwj5r",
+          "name": "wAVAX.axl"
+        },
+        {
+          "address": "kujira1emyuyf9thxkus7rzveqmn6snv46v98pv86vc5mxhrw5tqqqc7wxqzpe2xx",
+          "name": "wFTM.axl"
+        },
+        {
+          "address": "kujira1t474kt3hu0zpn6f989wnn794vvymud6hc6rdgxg20l45mc5agheq029t9s",
+          "name": "INJ"
+        },
+        {
+          "address": "kujira1dzkd8q5rphtdw8jlay9e3trw84z0ruf00genjnpjsaq37r5c4swq3esrdd",
+          "name": "UNI.axl"
+        },
+        {
+          "address": "kujira1ejp24ehnh6nh3mueseanksffn7us5cezq29p52vlfc069gszf6dqvngdpe",
+          "name": "LINK.axl"
+        },
+        {
+          "address": "kujira1k8q4h6k0z7n3vlc2nl339r40cxy9q5qp09swxkgdfhy23nfwe8yqcf04w6",
+          "name": "wstETH.axl"
+        },
+        {
+          "address": "kujira1247c0yvkxf3sf4zzu88sye5aqpqckjsmllk78uk3a89ezermldcs6ldxx2",
+          "name": "MNTA"
+        },
+        {
+          "address": "kujira17lygr9z479rrslsg6rm8elutgcrt2lze4nqjlwsrvqud4hdx6mdqxa7huu",
+          "name": "SOMM"
+        },
+        {
+          "address": "kujira1ur46evrz7jx7qq2rnxuzugvq04sq9pzwrja0j0kz3urj88wraezsdr2ala",
+          "name": "STARS"
+        },
+        {
+          "address": "kujira1tj6tuvjsfjepzfh7d7uqxrt4x0yuwng0mmu90mnmud8957zd2neqgde8yw",
+          "name": "SOL.wh"
+        },
+        {
+          "address": "kujira1wtpdeqysk7pe8nvjne7wzf549j3wjtmqgpktpsuqdgfv74xtnggqr6xz0s",
+          "name": "AXL"
+        },
+        {
+          "address": "kujira18n8u2znep0mrzm2fxfmq72zcefqj8902dxgwwgz4qd9mj7zswavqf9zqp0",
+          "name": "WHALE"
+        }
+      ]
+    },
+    {
+      "name": "GhostVault",
+      "contracts": [
+        {
+          "address": "kujira1q8p9n7cefe8eet4c62l5q7dx2c9y6c6hnlkaghkqhukt2kaf58zs3yrap4",
+          "name": "Vault: JUNO"
+        },
+        {
+          "address": "kujira1gqlvqhp8hqlvljcy2fpz39jslse39phye3drhe6ntdsmlyygkjwq9v6xmz",
+          "name": "Vault: OSMO"
+        },
+        {
+          "address": "kujira1jelmu9tdmr6hqg0d6qw4g6c9mwrexrzuryh50fwcavcpthp5m0uq20853h",
+          "name": "Vault: USDC"
+        },
+        {
+          "address": "kujira1sr3tceueht9tp6tzvxpjvwkfr8uk87edwwe24jt7ug7xn85za5tqq30tf7",
+          "name": "Vault: STARS"
+        },
+        {
+          "address": "kujira143fwcudwy0exd6zd3xyvqt2kae68ud6n8jqchufu7wdg5sryd4lqtlvvep",
+          "name": "Vault: KUJI"
+        },
+        {
+          "address": "kujira1w4yaama77v53fp0f9343t9w2f932z526vj970n2jv5055a7gt92sxgwypf",
+          "name": "Vault: USK"
+        },
+        {
+          "address": "kujira1e6kvcdpxtu30t8x9sx0k692tln9z636gyu8sqf6w5fm5z3jrvjjqc8qfkr",
+          "name": "Vault: ATOM"
+        },
+        {
+          "address": "kujira1e224c8ry0nuun5expxm00hmssl8qnsjkd02ft94p3m2a33xked2qypgys3",
+          "name": "Vault: USDC.axl"
+        },
+        {
+          "address": "kujira1zqt93wk5gkayyvclq7h9fyvtgvstu3kg23ez5hxgqyrtq2sut6jsk9tzx9",
+          "name": "Vault: wBNB.axl"
+        },
+        {
+          "address": "kujira1h35rpadutnwjrsy8nn83fhfsu54xs3tpgsn04fd8l08lxdl22jeqt6jmhg",
+          "name": "Vault: DOT.axl"
+        },
+        {
+          "address": "kujira1r57gjas00pftgcwg7xfg32246atuua5axmqlnnw9usdyzpfjjqusxsqcjd",
+          "name": "Vault: wETH.axl"
+        },
+        {
+          "address": "kujira19mmvst3l3y6c3mtyqhj7vxne4g69ayd9lq323w7k270p6fp0sy6qlv642l",
+          "name": "Vault: LUNA"
+        },
+        {
+          "address": "kujira1md94f5metrd4fhecalrmhtac5t4upeg9gz2e24hmuszdtgfxy85qvkphnw",
+          "name": "Vault: PAXG.grv"
+        },
+        {
+          "address": "kujira1xhxefc8v3tt0n75wpzfqcrukzyfneyttdppqst84zzdxnf223m2qm4g5at",
+          "name": "Vault: wBTC.axl"
+        },
+        {
+          "address": "kujira13aga84rpxpvuf9xqrz88pc2gtd3duz7qs4kvlgnzwhdurluhhncqh4exwr",
+          "name": "Vault: stATOM"
+        },
+        {
+          "address": "kujira1f3gz32fkrxaymetnfzxppj0yaqz3hjqf3m5jft6m5ehy9xat7elq3unwuc",
+          "name": "Vault: stOSMO"
+        },
+        {
+          "address": "kujira14vdfdpsrr8u4m3zvrfa0d6ekzc52xp0lemz2wjh8g0hu225nvm2qhcpd9m",
+          "name": "Vault: AKT"
+        },
+        {
+          "address": "kujira17kl23pj9sfzt0ytg6pdpz6ue04emmfczdae90xzwvrp34qvqy3tq8297uv",
+          "name": "Vault: ARB.axl"
+        },
+        {
+          "address": "kujira1nme9czeqz23w9e6gmxqyk3vat3frl4jjm79665ukh0ypn3s8vcws3s0xt5",
+          "name": "Vault: wAVAX.axl"
+        },
+        {
+          "address": "kujira1tn9avv3nug2y0wxsqchrtardxrfdhsfh7azzmfhygy6fryfayhnq44pv03",
+          "name": "Vault: CRO"
+        },
+        {
+          "address": "kujira1xrl5g68yhwspqzn2xtsq07keyv4ntcm8k477zkaadw0l58xeygdq7zkl5a",
+          "name": "Vault: FET"
+        },
+        {
+          "address": "kujira1ejcmcak0yxsqxy94w62gu74n3gp557hf5d200y022zrnq7jr7udsrwuk0n",
+          "name": "Vault: wFTM.axl"
+        },
+        {
+          "address": "kujira1fhca5fgr4zrvl0me4p2lahxsk9a5v7nvv0uxsrld6udw7sdj5mhscdetns",
+          "name": "Vault: wGLMR.axl"
+        },
+        {
+          "address": "kujira1yntegc5v3tvl0xfrde0rupnt9kfnx0sy9lytge9g2mryjknudk6qg4zyw9",
+          "name": "Vault: INJ"
+        },
+        {
+          "address": "kujira195zfkf8uzufmwhc4zzclythlh43m2rme2rd3rlstt6c7yzw386xqskc02y",
+          "name": "Vault: LUNC"
+        },
+        {
+          "address": "kujira16wvvrvl5qgx9x0kdj8tqr6jz5dncmt3a9xh5pl4fa9q0pwt3t7zsuy9hu5",
+          "name": "Vault: wMATIC.axl"
+        },
+        {
+          "address": "kujira1pdfmup5qgqdlceh5ygaj67lyk59ntk8fk7lwtp0m2z2wcqgndslq8xxqlk",
+          "name": "Vault: SCRT"
+        },
+        {
+          "address": "kujira133d9khk2m9ckxt7cy7fypmpy4a3st5azsq5se7wz90csjavjktfsc59c4z",
+          "name": "Vault: NTRN"
+        },
+        {
+          "address": "kujira1fj2y8uslgw89x50scw7njwxjg4f42u84hkw3nguf3kn0fm69wxqsrl3p6k",
+          "name": "old"
+        },
+        {
+          "address": "kujira14r4d6xw6jgu6d4en0uxalx9slaft54h499scmeyj63w4axavhvuqdgfr8d",
+          "name": "old"
+        },
+        {
+          "address": "kujira1t6anuwgxf22av6kna33tyyfapetca243zydvkahmv252f03gvapqsjv2ln",
+          "name": "Vault: SOL.wh"
+        },
+        {
+          "address": "kujira1ya42knfcsvy6eztegsn3hz7zpjvhzn05ge85xa2dy2zrjeul9hnspp3c06",
+          "name": "Vault: MNTA"
+        },
+        {
+          "address": "kujira1fysndenkvc63jttn503zfcqdjux3cu87pz9p9dzx0j47kt7dvrssd685jk",
+          "name": "Vault: SHD"
+        },
+        {
+          "address": "kujira1fkstg6fspy2e2c0j28fampext5raesgc9np639sth8myrwglrfpqujrdfl",
+          "name": "Vault: FUZN"
+        }
+      ]
+    },
+    {
+      "name": "GhostMarket",
+      "contracts": [
+        {
+          "address": "kujira1sh0465gw8g275c9c2k0gxkfky6vwhccwfpq7wqhzzry3y87cdyksxwjwk6",
+          "name": "Market: KUJI-SOL.wh"
+        },
+        {
+          "address": "kujira1qgthlxasext68mtq9ffag25hamcl2hlftcvncx6up3y5p5gjcdwsrzu8c6",
+          "name": "Market: stOSMO-KUJI"
+        },
+        {
+          "address": "kujira1z99vsels30qxd0t2zh9uemveyg6s0luxdmjcj3z8w06dzw3xg7mse3u665",
+          "name": "Market: USDC.axl-KUJI"
+        },
+        {
+          "address": "kujira1fpqcnev8dq6cd9pkum3wnt4jraxjeflmjcr9xqush2fr4ke4aupq6d3c6h",
+          "name": "Market: KUJI-USK"
+        },
+        {
+          "address": "kujira1fswgxnl7e0ta7u08nr3yg9nvupt0urdq4f7trhzwtcav7jkldqsqv605kr",
+          "name": "Market: KUJI-ATOM"
+        },
+        {
+          "address": "kujira1dwyyglafmme9hm8mek6j5et8z25m5uhy7edkrwltwumav56e8y5q3gpx8d",
+          "name": "Market: KUJI-USDC"
+        },
+        {
+          "address": "kujira13thxz4a4gsk8mn6scvsgmfgcdu4axjqhpwrpw3474trsztly9tmqywwx6x",
+          "name": "Market: KUJI-wBTC.axl"
+        },
+        {
+          "address": "kujira136ywp5ljsundz952h37pdu9yw2v6n9zshcy67tqfp0w4jfzlnp6qcypm6d",
+          "name": "Market: wstETH.axl-KUJI"
+        },
+        {
+          "address": "kujira1jwftqtpva4e4scy4f8ayce56fmeyrzds0xzaelszm9k5lcyrctlqhc65mm",
+          "name": "Market: KUJI-USDC.axl"
+        },
+        {
+          "address": "kujira1nxhlw9cvd9rrlkjmdkzqku6323estvgtttfvl8p8guung7p3lfrqd8d7kr",
+          "name": "Market: ampKUJI-KUJI"
+        },
+        {
+          "address": "kujira14xp448azcnv74efse60pf2mxej0evwty5rvy5shukv77vrkh6w2q9al4qt",
+          "name": "Market: KUJI-INJ"
+        },
+        {
+          "address": "kujira1eg3gknucu8dafp4e8qzeyh999w9k4cyf9sup9gyl0nu8cesfuzcqk2ht27",
+          "name": "Market: stATOM-KUJI"
+        },
+        {
+          "address": "kujira16vzv7anfmtg78w66arw4w5cwg2kvgw6d7htcuncyyys8wf53j2wqls0arx",
+          "name": "Market: KUJI-OSMO"
+        },
+        {
+          "address": "kujira1aakur92cpmlygdcecruk5t8zjqtjnkf8fs8qlhhzuy5hkcrjddfs585grm",
+          "name": "Market: USK-KUJI"
+        },
+        {
+          "address": "kujira1l9l87c7j68ws9nkzm25elaedq7x8gg2f4dn8zqm6k539n56hptes58x6m6",
+          "name": "Market: KUJI-LUNA"
+        },
+        {
+          "address": "kujira1qtwv89gtmg65uphxlwmq8ma5quqjutd4yv29mfuw5wn5xzed52hqawm9c6",
+          "name": "Market: wMATIC.axl-USDC.axl"
+        },
+        {
+          "address": "kujira1qdyrewr4760gqjtepgqrr3vhpltarkxc6jlxpzsupqhlr9kvtwusy5vzax",
+          "name": "Market: USDC.axl-wBTC.axl"
+        },
+        {
+          "address": "kujira1qcqxs8twh505ey0w87mu0f9gjc4dpqlm64t734yftuz7t2kee09smdzy76",
+          "name": "Market: ATOM-USK"
+        },
+        {
+          "address": "kujira1ptqmu2kjr892hnh7mpmeam9hlppwlrxpxftkvunjgths500yvpgsyejufn",
+          "name": "Market: USDC.axl-SCRT"
+        },
+        {
+          "address": "kujira1pu49hthnf9xgvtw8hx2glsljdz3dr90z6uvy7jlp8e8s94zlhmls20yhpd",
+          "name": "Market: stOSMO-USK"
+        },
+        {
+          "address": "kujira1rp82my3e2vlr3eu3kkvzyscnzyugtxzg9dh96wpc9pd2jq0r206q0vdru9",
+          "name": "Market: USDC.axl-LUNC"
+        },
+        {
+          "address": "kujira1rzp4s0hh66f48ucadfkr6hs8dhfp09ejc00x3mvwwm77ncmx3hjs24qahg",
+          "name": "Market: stOSMO-USDC.axl"
+        },
+        {
+          "address": "kujira1rj29nn7049sz329dl0sdnc4s9sntj95snf9uq8mcng5j53f0mjashfv820",
+          "name": "Market: SCRT-USDC.axl"
+        },
+        {
+          "address": "kujira1ray7jwummuq9uj9cypgek6s9wy4683sqfzfsh64rl2wnfp7q0h6q5h2l46",
+          "name": "Market: USDC.axl-stATOM"
+        },
+        {
+          "address": "kujira1rasm5alqat2p2ztp49p7r53mchear6lzadvnm3cqsuajsx3srs9sdftgey",
+          "name": "Market: USDC-MNTA"
+        },
+        {
+          "address": "kujira1y2ut2tcm4m60z78l24p7p6djv22vjwc06pzkuy55qykjn8zxyarqfh09uw",
+          "name": "Market: OSMO-USDC.axl"
+        },
+        {
+          "address": "kujira1ydu7rsk00ygxr9hz06h3n0dysedcq072uufcyp7fxdnwa8zrntpsjjpqy8",
+          "name": "Market: wBTC.axl-USK"
+        },
+        {
+          "address": "kujira1y5606y0q6hq2mgs2d5ceg9r965dk6uw5rusr4zcsylvflxp4w7es4yrgpd",
+          "name": "Market: AKT-USDC.axl"
+        },
+        {
+          "address": "kujira199s9lxfetcvc0n0gvtexcc0tmpxjee6vm5q4uqfdfv292qfr7uaqkpuu6v",
+          "name": "Market: USDC.axl-JUNO"
+        },
+        {
+          "address": "kujira19fkntnvua2dllxtlqg5p9ce5nyg6nfwrla3px24rt9xcf33qjvks5l8sf0",
+          "name": "Market: USK-NTRN"
+        },
+        {
+          "address": "kujira19nwdajawy904aanq8m9nmk7z0ze7kfjtqvce42m9z7ucfm58wz0qp349fs",
+          "name": "Market: qcMNTA-MNTA"
+        },
+        {
+          "address": "kujira1xumhdlvjp5n8vnpsj5t32v9qy9hycg40s5n3se0mxuzzdlunaemq32d69j",
+          "name": "Market: USDC.axl-AKT"
+        },
+        {
+          "address": "kujira1xa3qnrpjnvjzhc882xek2ghxf237wnt49f2yhu99vpuvj4tdjhfqwlrlq7",
+          "name": "Market: MNTA-USK"
+        },
+        {
+          "address": "kujira18lgq4egc9w8j3mmjfdjxph3gqak6emzcvvcslsyqumzdckqmdvaqsq0w7v",
+          "name": "Market: PAXG.grv-USDC.axl"
+        },
+        {
+          "address": "kujira1gpgj03nhkt06fm0ca60fhg3f6ewsmdqh0svkwrv4r9wfzt6eu5esckl5la",
+          "name": "Market: wETH.axl-USDC.axl"
+        },
+        {
+          "address": "kujira1gzktqy0t22ryjnqfx8869z88mrrpah296m55wxy8l7qn3ks4vhhsy0x32j",
+          "name": "Market: wGLMR.axl-USDC.axl"
+        },
+        {
+          "address": "kujira1gk76hvc7qlu7fcjy58477nu6fc556e6tqvhlw7q02q6levsewufqnua8y6",
+          "name": "Market: nBTC-USK"
+        },
+        {
+          "address": "kujira1gl74auhehy40d6w9wc7dz3gwda25uwzx8yrq35vna462ygrfewts0u80hq",
+          "name": "Market: LUNC-USDC.axl"
+        },
+        {
+          "address": "kujira1fg5cn4537y5lr7d5v9c8avg26hmfespznrz2yr86h3gdhsh8lpgstcjkks",
+          "name": "Market: USDC.axl-ATOM"
+        },
+        {
+          "address": "kujira1fdujgm7a6qg2h0awe05377g288m9ejxv2av5ynyrp6mahwka8w6sddqyfx",
+          "name": "Market: stATOM-USK"
+        },
+        {
+          "address": "kujira1fhx20htag2saw9g3w8uwdv203ucvpmcxlvdwtljm5rmrxn4pu7dsqkl73k",
+          "name": "Market: NTRN-USK"
+        },
+        {
+          "address": "kujira1fu04yc7pwaxg8gnplnmcku2vk58j54cquxy46c5jyd09c8au2jxq2nd379",
+          "name": "Market: MNTA-USDC"
+        },
+        {
+          "address": "kujira12r706fa0exy85f2y7gj8uwrwk4epj35tfv53h69mtqke3gxy0zmqekwx4l",
+          "name": "Market: USDC.axl-DOT.axl"
+        },
+        {
+          "address": "kujira12888k926jhrcsemxpu7qe3hta7rd32w2pmpa8d5ar4x54gykg27s6np8ez",
+          "name": "Market: LUNA-USK"
+        },
+        {
+          "address": "kujira12gdczsewrxr36a5y29044v2e2s2cs3pjnjgtv9r5k6zk2pr7w0xqlhxv94",
+          "name": "Market: USDC.axl-wGLMR.axl"
+        },
+        {
+          "address": "kujira1tyk80k47navkxl8eds3ztwf732k29t5zekrf36rxxpwu6tyd6zwszs94kw",
+          "name": "Market: INJ-USDC.axl"
+        },
+        {
+          "address": "kujira1t2mhclg2vsalgj5622qj26ng4hry8q4lrkd0v0cfzelu29c2amuq4g3kxq",
+          "name": "Market: USDC.axl-wAVAX.axl"
+        },
+        {
+          "address": "kujira1t0jhnuryzxtyqf0pyt95nu9x7kvdzx2tc2r0s3mtzlpjd0k0rr4qeak6e4",
+          "name": "Market: USK-STARS"
+        },
+        {
+          "address": "kujira1vfr44c6lcgpvvn2azra35szdpg2g50ffx5h2kjxzqcd0jp0v4n0sx3agk7",
+          "name": "Market: nBTC-USDC"
+        },
+        {
+          "address": "kujira1vskf87xj8ulvazm23t534rsargv77snmphk8u73cj4pq3dupf4gs6c9l47",
+          "name": "Market: JUNO-USDC.axl"
+        },
+        {
+          "address": "kujira1dcngpyuyc3fcypj69emka0uk3xeemxdrz7gx792uw7f99srhw2sscnmywg",
+          "name": "Market: USDC.axl-CRO"
+        },
+        {
+          "address": "kujira1w3239v6syc7kzjxxcry6zjh099zjsgse6yvps99ar87esq6zx97srktuqa",
+          "name": "Market: USDC.axl-stOSMO"
+        },
+        {
+          "address": "kujira1wluc9s0fug6xx6ygeq5xjq3q4kx20uerhc6qe0shptfxcvgzvvkqhxqhv3",
+          "name": "Market: OSMO-USK"
+        },
+        {
+          "address": "kujira104hh9ln9pk0983vlqxtkapa0r07pxdw4rvswlf3twdkz5zvjarfqpc7h7l",
+          "name": "Market: ATOM-USDC.axl"
+        },
+        {
+          "address": "kujira10cmukht3esg3nwt64kjz3wcv8ap8ugssg7nr4yl66mkqdf57gyusnz6myy",
+          "name": "Market: USK-stkATOM"
+        },
+        {
+          "address": "kujira13l2x25c85te7ydhglgmlkdcrxs2sx7wqw5c53k8cz9ypmev9lj6skfjf4e",
+          "name": "Market: DOT.axl-USK"
+        },
+        {
+          "address": "kujira1jq4jre0erjmsdfstt6fctxg6t4nnkn9vcv6m3qzwnzsh4r0upzgsqkevgn",
+          "name": "Market: wFTM.axl-USDC.axl"
+        },
+        {
+          "address": "kujira1jph3wj22lkl5kh63gxrqv3rz2lx3ka6du6pjqxvqn7tfh4rq550qy8k647",
+          "name": "Market: USDC.axl-INJ"
+        },
+        {
+          "address": "kujira1jrwaayyhmqhj6s5fzx9v6akmcxsktz56fa5spz0km6p3r5eduyjsvus77j",
+          "name": "Market: USDC.axl-NTRN"
+        },
+        {
+          "address": "kujira1js8g0j7yxqttw8lyqlcdt68vnxqefqyh75ar3t9mtagmz6r90y4q6rr2p2",
+          "name": "Market: FET-USDC.axl"
+        },
+        {
+          "address": "kujira15znqsswksq3kttm3pa0rpxysdx2cyrxfg0k0j7yg6u2ya24g6ymq09757h",
+          "name": "Market: USDC.axl-FET"
+        },
+        {
+          "address": "kujira15ukt3sqj0pczae8q6rjel8320cv8wu3mfw775s3e57gu49rssczs9lvett",
+          "name": "Market: USDC.axl-wFTM.axl"
+        },
+        {
+          "address": "kujira1447x4l0mldqrmw7m3jucj6d2tqzuvq55sdzuepvrlt9cwcydeycqk6m2us",
+          "name": "Market: DOT.axl-USDC.axl"
+        },
+        {
+          "address": "kujira14ul4zced8uecd7aqtac4397ys0y2uyhgfj0zr0sjq78damxl7sxskudeuu",
+          "name": "Market: wBTC.axl-USDC.axl"
+        },
+        {
+          "address": "kujira147lhx45w6sc556hxv4z993383lgq73g3rgygedda806z3mphxqhqlu2plf",
+          "name": "Market: stATOM-USDC.axl"
+        },
+        {
+          "address": "kujira1kxsfuw7m8ytmgvtsus40fg725h8pxw3ved7nkvvuyjehxus9ydcqnl4nmc",
+          "name": "Market: wBNB.axl-USK"
+        },
+        {
+          "address": "kujira1hvz9j8d6yxga2h4xvhjaccxwnnv64y8nf699r06rp7js7f9a4x0q2kcxzy",
+          "name": "Market: PAXG.grv-USK"
+        },
+        {
+          "address": "kujira1hm7fnc90c742chwcn57vv7jvx785dvahhml7r4at7m2xxfjtevxqmmzy23",
+          "name": "Market: wBNB.axl-USDC.axl"
+        },
+        {
+          "address": "kujira1hlknsfc2dpax7avtr8h5uy2w3tusj39thwp5f2j99h378shsj40shqa9qm",
+          "name": "GHOST: Market: USDC.axl-PAXG.grv"
+        },
+        {
+          "address": "kujira1cwylrd5492x0p7ekau0d0tm7gyy42chrrndkptx0j785nt2a5ktsn8qrcx",
+          "name": "Market: LUNA-USDC.axl"
+        },
+        {
+          "address": "kujira1egr92mccxjxg8t6uv9clnzzfpfmv4e7r0fjvya2v7t9u06nu73rquerym6",
+          "name": "Market: USDC.axl-USK"
+        },
+        {
+          "address": "kujira1600mg2xazuec0hsty77jl3kvl9kje45un59u5r5gmqxdantcf3eqxtnqfv",
+          "name": "Market: USDC.axl-ARB.axl"
+        },
+        {
+          "address": "kujira160ksljczfsxewyf03c8s5lvhaqvwxsm5zr6nfjq2un7zs74e2aysjuye8j",
+          "name": "Market: wETH.axl-USK"
+        },
+        {
+          "address": "kujira16jvy0tf8fdwfsfcuj45fj2hvx0urh83gw28mm7e4x0f45wa7wt5s76apz6",
+          "name": "Market: CRO-USDC.axl"
+        },
+        {
+          "address": "kujira16c3fvjy9cc6nggvju7v2rr6r0dg6jvrtwv6gvn424ncffy3t4r9sa0ef9p",
+          "name": "Market: ARB.axl-USDC.axl"
+        },
+        {
+          "address": "kujira1uq8stwcjsn63pshsf8gw9vql2smcsmvhl4kaxzvkpeelz0ne0r6sf5at69",
+          "name": "Market: MNTA-USDC.axl"
+        },
+        {
+          "address": "kujira1uykpxn2y8u727cpa8he9sw0vpm78kdt5725ytqvkmzhaf6zgjhlqj86m3k",
+          "name": "Market: USK-MNTA"
+        },
+        {
+          "address": "kujira1u6h2x7fvavfvrkz8g90xgj6f3nu9z6way69sun0w37j2gp8gk7ssac6n75",
+          "name": "Market: USDC.axl-OSMO"
+        },
+        {
+          "address": "kujira1apefg3pm4kucny3y26nqs57qeavvl7gzquxhm5rjgumvcuekf7esreguaa",
+          "name": "Market: USDC.axl-LUNA"
+        },
+        {
+          "address": "kujira1avffxgkhn27kwwes38x5me40mrna5z98zwync5kwt68ua6hughtq0tyh33",
+          "name": "Market: STARS-USK"
+        },
+        {
+          "address": "kujira1a6hhtps5eus0uqjupcug0ks7fzman70eduyph33999tr3tuhgcpsuked0l",
+          "name": "Market: wBTC.axl-USK"
+        },
+        {
+          "address": "kujira17rgx0xpkgx4np6njk43rs6lq0qqcly96jvp63uecl7yqcff2jw4qn4jch7",
+          "name": "Market: wAVAX.axl-USDC.axl"
+        },
+        {
+          "address": "kujira17vd6lvee5rsnhkr5qvzrpec034m6sc7x4ucm2e8a2xd32jn4t0zsaal9sp",
+          "name": "Market: USDC.axl-wBNB.axl"
+        },
+        {
+          "address": "kujira17vh59tnxdxjunfwqvftv59epulvszf0up7p42hdlhyttz3q6s4esadsewc",
+          "name": "Market: USDC.axl-wETH.axl"
+        },
+        {
+          "address": "kujira1lxane500vcvrc0cjj0rak2h2emepm9lhv9rgrxarkwqqttyurznqakexed",
+          "name": "Market: NTRN-USDC.axl"
+        },
+        {
+          "address": "kujira1l0t6rafq7ufsm3aewskf6dme04cr3w2yg3l3y7hzlls2aqfcmt0q7hxuvc",
+          "name": "Market: USDC-stkATOM"
+        },
+        {
+          "address": "kujira1l7wmhl5mlqjf8l43hc4tj8dgty4maya9a65j968lq00f5482rs9q9xmw29",
+          "name": "Market: USDC.axl-wMATIC.axl"
+        },
+        {
+          "address": "kujira1qakxyvv76nynvqcemvsawkwkq4sadnwlt9p50zjg7stgka2awdts9dm7vm",
+          "name": "Market: KUJI-wETH.axl"
+        },
+        {
+          "address": "kujira1zgd5papvax22hc3p85qf2zyydg73ln7rlmd8asdj6ccrtmal6dhqkpfzn6",
+          "name": "Market: qcKUJI-KUJI"
+        },
+        {
+          "address": "kujira1jrs4glwl9cuwhjxtn6yhrrf329u22j6cwdrfq3cd694p0hk5fy0qutssvy",
+          "name": "Market: KUJI-PAXG.grv"
+        }
+      ]
+    },
+    {
+      "name": "Orca",
+      "contracts": [
+        {
+          "address": "kujira1tnpefqpj5xmetcnnfejkvqqr8v98eaae837pqr2d59zuksgfnmgqg5df9d",
+          "name": ""
+        },
+        {
+          "address": "kujira1vcvs65esfukj8ltawmhzz6wk6vl49cjmejuq8szj60edheerte3qwj05k7",
+          "name": ""
+        },
+        {
+          "address": "kujira1nt76mfz0jx9dzz6mgxd2hvxwzs9tjkn9sm335mrx66zc4xx7mh5qpr8v2v",
+          "name": ""
+        },
+        {
+          "address": "kujira1qy0w4lq65j6fvu90a669s9dt8hf2r96w4ta2z9y6vpkeqkxyawvqkcdjeu",
+          "name": ""
+        },
+        {
+          "address": "kujira1q9w5x3l9lzlmpnsuwa48lms0ge26sx9kcmmh482p76g43enjkxhq7tvkd3",
+          "name": ""
+        },
+        {
+          "address": "kujira1q8y46xg993cqg3xjycyw2334tepey7dmnh5jk2psutrz3fc69teskctgfc",
+          "name": ""
+        },
+        {
+          "address": "kujira1q7me4uhnczn5hanjytj8re9lykjvkfuxc92x0awjevl2yaj6grnqgtcxlh",
+          "name": ""
+        },
+        {
+          "address": "kujira1qlvfeu02a8gqr3l6e7vdesr25ch5juuqvkl06apce2dsg6ed2qlqr3r9gm",
+          "name": ""
+        },
+        {
+          "address": "kujira1pq2qqjuxwm93sxhr9s3vlpj7lrtjfdml68qjf3a3qfpw5ctj67nsdfmkrv",
+          "name": ""
+        },
+        {
+          "address": "kujira1pyk5uuc24vymhd58getklf6vk67s5hez6kw93dzxf90myrakxz3s7vn6sr",
+          "name": ""
+        },
+        {
+          "address": "kujira1p4jguykwh7mw0aq2w8c5ueunnqs6dt9ftjsxmntf5wfj2922gc3sz4l22m",
+          "name": ""
+        },
+        {
+          "address": "kujira1pc2u05xe5h68qjuy6xe9t4frx6ndc5j50xgrs3qnjzyp3jt0wdtq6tpvut",
+          "name": ""
+        },
+        {
+          "address": "kujira1p748kkq6qmhcml0ycm0g8n4vns7rnch2jtw7mzsrcyudjmpqzzvsy4clw6",
+          "name": ""
+        },
+        {
+          "address": "kujira1zvnhkgvmswkqm8f6xa0qsd3znsryzcuhh29y6gdrmtywq0n8jguqcxye8n",
+          "name": ""
+        },
+        {
+          "address": "kujira1zvkvjvnqdkh050tee5rtd28u9tstnj2pp4lxkxucequ5wml8enuqy4fmas",
+          "name": ""
+        },
+        {
+          "address": "kujira1zkh4y25snp78qt6zauucklw7wuudss2n5vuya7p79uah922uwudqmw6r8a",
+          "name": ""
+        },
+        {
+          "address": "kujira1rf2h5f85hcfk934j6sfet68qeac5833a4mvnq523ej0g4sqd4ufs8cthh0",
+          "name": ""
+        },
+        {
+          "address": "kujira1rdaw7qtpkt2ech5f9lf4377n39gsqd7yxxp4hglfwuf732w5xdzsq0mm08",
+          "name": ""
+        },
+        {
+          "address": "kujira1rn99882aqqy6zcs6clua7zn6zsl74hamqchacg8d9gxh304hequsflxfjt",
+          "name": ""
+        },
+        {
+          "address": "kujira1r5n48c0pc3axf9mmhguanayw547qcstyx55evcq65svjndfrdx9qrwt7hl",
+          "name": ""
+        },
+        {
+          "address": "kujira1retne3qavs8r9jxrcj4aqun7zdgfgrvn5zm9h950layktc68aqrq3u8nd0",
+          "name": ""
+        },
+        {
+          "address": "kujira1rlscrsfhjs3mkhr0rl2e6yfy42kg5g73590dszymwfxhpwgxrlrslwmc0v",
+          "name": ""
+        },
+        {
+          "address": "kujira197j8vwtxeh95cvrgzy0luzws84fqe98caq03rs6f0p24cp7fq48qxxzh3h",
+          "name": ""
+        },
+        {
+          "address": "kujira1xqsnkxm63zjufz679d7jtj9yrzdupkdlncdgpfqsgtp5auguztpsq90hq7",
+          "name": ""
+        },
+        {
+          "address": "kujira1xydx37duu0ghlh9un9rpyfvc6gmfrwn05y52du6sx2alj82sm3eslvmg3j",
+          "name": ""
+        },
+        {
+          "address": "kujira1xw6uhcz4rw4f7hhcn4markf2s76mypu4pwdpja5fe27y944vdrssvdrnwq",
+          "name": ""
+        },
+        {
+          "address": "kujira1x0kynan6p0chzmqyc9utq3y6ygq8t343cxuvua598uq6a0krvu7sny98m2",
+          "name": ""
+        },
+        {
+          "address": "kujira1xc4mksfgs9cww7mlth3gqp6dfx9wh8znvdps5xt4yasxnkhd7kcq2nvxl4",
+          "name": ""
+        },
+        {
+          "address": "kujira18yr2f0lynrtra6lyegc6dn27gsdwcqmrct2ssvvrcrcayv9ej4yqtw77du",
+          "name": ""
+        },
+        {
+          "address": "kujira18sgt5sfs832s8a7a9htdad8mtwxph8r3ufut4cnc0vjgsxawde0qpd02pt",
+          "name": ""
+        },
+        {
+          "address": "kujira18jzq7upxxeaanyv2062clcr7fsucw3mmle2ck94rmulhzyjmc9lslpmh9f",
+          "name": ""
+        },
+        {
+          "address": "kujira1g99k7dwvgeh5uampt7237tasw0d9tufz8pgjhj2m6zn3g7sxyj7sdhr3vu",
+          "name": ""
+        },
+        {
+          "address": "kujira1gdqgq270w490hemdmyc9qdmmcg9x6tdx47lhj3e4twfukvdrlj0q970ly9",
+          "name": ""
+        },
+        {
+          "address": "kujira1gdtp92jlmt0ek36d7vjw7d7088yn8a2500m765zugz7zwvjdnsksu6g6jh",
+          "name": ""
+        },
+        {
+          "address": "kujira1fxsy8k4utwene4rtzctx77h6wa4f95pv9zga37fn8n506m80qaes9xaa5v",
+          "name": ""
+        },
+        {
+          "address": "kujira1f7ykhv7lkrctte4tj85qhj2tpzx6wpvk4r7m8f8uj7pr4zepqttqrzuud0",
+          "name": ""
+        },
+        {
+          "address": "kujira12fw952futckghacgl4ca3l5r9unf3csa38fhpv9vmetzmv3pklvs063g4w",
+          "name": ""
+        },
+        {
+          "address": "kujira12n6yghp8l2gwz9zxnle6e7gm9d0hz4uvnlyaadw5y05ch50c6qrqg4k7r3",
+          "name": ""
+        },
+        {
+          "address": "kujira12cp7te0h39u2h6kjqrm9pautkpmee8c3k0487f86eqlpc2l9an9sdt9yg8",
+          "name": ""
+        },
+        {
+          "address": "kujira1t0fhck94yauu8j22jjdevvqx33ljtfvfzs34t4nrgq8832ng3t5slmw7m6",
+          "name": ""
+        },
+        {
+          "address": "kujira1t3fcj60z3l3twguu88kkj9zmg453u9f58lgv2edv2xh5wchr08us50gape",
+          "name": ""
+        },
+        {
+          "address": "kujira1vzjjlwgg3kzscqvrh66tptjnqzuuzjka0g2v6kgawsf7fgr2pctse8d3u8",
+          "name": ""
+        },
+        {
+          "address": "kujira1v8rzrq77vvnlvkyvlxc9qgj7u9gjtxcsrpu5eappra3ej7k44gjswvz7p6",
+          "name": ""
+        },
+        {
+          "address": "kujira1vk7jhyj3sgrev7jwenzz7stnqtvf6jxwca9348qcr69vegg3s62qxf0tue",
+          "name": ""
+        },
+        {
+          "address": "kujira1vl5nmvujnwaz8gzqd6rm6wzzqh9lhqww6zk9zjmlfjc82z84znusqw3u3c",
+          "name": ""
+        },
+        {
+          "address": "kujira1dy4dt3um2p3e8q8hklqn595gyc0lkc8c9608zdp4kpln5pljvrfslnwgue",
+          "name": ""
+        },
+        {
+          "address": "kujira1dut3mk28wr4ls8u2tfg7zerkrwlyrdtcktm84f2mstz3esz86csshp6p4k",
+          "name": ""
+        },
+        {
+          "address": "kujira1w89df8jswv0m4fvj6rpy2hq8jp3tgn82pglwqe20lhus957a5qms77s863",
+          "name": ""
+        },
+        {
+          "address": "kujira1wa0cls9sf9x0svxajl2n8q0fyrfc4q377lv4semtwger4j8aacfqj25ujf",
+          "name": ""
+        },
+        {
+          "address": "kujira1098ay2tx2238hwfmntjyfjms9zyqwlcdvmydyhq9d08lt8tj5mlss06myq",
+          "name": ""
+        },
+        {
+          "address": "kujira10tsd6x03u0eru7xw4m95ejh2twp4eza3tlasa33lkwcc4xr36rhqug6wtu",
+          "name": ""
+        },
+        {
+          "address": "kujira10405w4rt9pdrg8znx0rs8wkf98e0lu3eg3n8zev3tflujqzenvqsfnfc8g",
+          "name": ""
+        },
+        {
+          "address": "kujira10kw96wg2uftkzdleztmw2n66esjas4nt5er7h6l87a0u93y3jq0scugast",
+          "name": ""
+        },
+        {
+          "address": "kujira10kcpcghj3hp74awx6fyujjwa7dmejpmwj2zqa4uyrh76cemdzeqsl2yxza",
+          "name": ""
+        },
+        {
+          "address": "kujira1070qfw283ywwmmvjwg2gwcd37vc5nlweetnrq88udg8z95mqlucstrmdjc",
+          "name": ""
+        },
+        {
+          "address": "kujira1sz67myglwpphmcsvcs9z4te7l7jdmwpa3d3c2c8e9pwm0za7kklqmrk7c9",
+          "name": ""
+        },
+        {
+          "address": "kujira1sd2krzrnlrcnda2tn40s6lgep6a0k94vwre0ljvt79k5mqv0vpxqddvxfe",
+          "name": ""
+        },
+        {
+          "address": "kujira1sdlp8eqp4md6waqv2x9vlvt9dtzyx9ztt0zvkfxaw9kxh3t5gdvqypxlwz",
+          "name": ""
+        },
+        {
+          "address": "kujira1sm4ct4fvhqy7keawyrsjax0ff6jlpql0qc0tgkcngzfyh7yfyytqpyrefa",
+          "name": ""
+        },
+        {
+          "address": "kujira13wd3tqd3k2hldhcpqm6wnf00rdx98yf5a2sv3s7mzs7uwgqzvpnsk9kygc",
+          "name": ""
+        },
+        {
+          "address": "kujira130jy37nrv2gydjn6lph36fw4t3gs6u858ar9zrwkx9xclczypsgs53v39q",
+          "name": ""
+        },
+        {
+          "address": "kujira136uy30aue5e8h0qm2arn3dw8sexgduuun08drv8gtcclgyr6v0eskxmuxp",
+          "name": ""
+        },
+        {
+          "address": "kujira1jqff8wxvu97mpm0m88fnl4qxnfvwve5tlwzgm386su7kqfj380tq2z3zrp",
+          "name": ""
+        },
+        {
+          "address": "kujira1j2nygy0hg0v3r6wa4qhx69xqu8kkgwwtky3wl0zxa3wswqap6mfqncr098",
+          "name": ""
+        },
+        {
+          "address": "kujira1jn25lueyhhe89j5hx74yazmz52ucmkyyar8vxmpfwzwvegqwn6ustfrudu",
+          "name": ""
+        },
+        {
+          "address": "kujira1nfyqjuupjcl5gyy4ruzntfp75amhpanv52c8vgtmc37cc2xspd3qwukcka",
+          "name": ""
+        },
+        {
+          "address": "kujira1n5sn22xgmjww7esezvf9ykgujugs5clxluqlw3hasxll5f6klymsq4urvc",
+          "name": ""
+        },
+        {
+          "address": "kujira1nh09mmjhmj9x8t7laa8wktfpul42ykg4zgfljx5rgnfhjzjvjrfsy8lta2",
+          "name": ""
+        },
+        {
+          "address": "kujira15xf7rsnuagkjyf5ed6rdecgygtak80kdnc0t87uv5606y95dcntqyee5la",
+          "name": ""
+        },
+        {
+          "address": "kujira153h08qcf32vfaj47w9v3tu0ymqv3m52csw4wg0v5s03t2qkryfksr7kwmt",
+          "name": ""
+        },
+        {
+          "address": "kujira15j526anlxut96rtdsxe47ngxxnud9xtzpkx0xya0agyk54hs3wwqy7fw3f",
+          "name": ""
+        },
+        {
+          "address": "kujira144sn0hdpar2enufzme5wqgefeng6m6np6csadmwy7sk5ae3pv9wqw0hj75",
+          "name": ""
+        },
+        {
+          "address": "kujira14ez5uee4v220ruarg6s7rl2zqk7n7gxm0kl8urllds5vpswhkhvsnqnveg",
+          "name": ""
+        },
+        {
+          "address": "kujira1k86aq2stfe26ajmn4lgq2cl7w46m6hfjryacwcgg0rzxrh5ld2sq684wrt",
+          "name": ""
+        },
+        {
+          "address": "kujira1ksncqdtvejxrwwf6ng7lttqxe2parukqqd0eu5c2u9pqu26ru59sw3csem",
+          "name": ""
+        },
+        {
+          "address": "kujira1hyjgmdverqec5uzfkw7augyecju2gql4rs2njyzjr7mwm62jvv3qx3kupq",
+          "name": ""
+        },
+        {
+          "address": "kujira1h8z8th0w65y6cz35k7k6j2e0uldm7grtuw62z8x3c5v0fgv2z6ts9jmt8r",
+          "name": ""
+        },
+        {
+          "address": "kujira1hdm7rw8t9903t5etqc6mpce3q5dslqqhczznvkz5xr4rzrq72gpqwkxlws",
+          "name": ""
+        },
+        {
+          "address": "kujira1h3qjrpgg66a8agwscps4ma8crhg3lemywqfnd80g3272hvjcugxsmluxfk",
+          "name": ""
+        },
+        {
+          "address": "kujira1hea5n3fqed3fdgcera2z6zewsyg7cmym50z3fzvfcs2qhqs9x2hq6neran",
+          "name": ""
+        },
+        {
+          "address": "kujira1ch03l6pvwt8tz6p5egguw5sd9pfqk32vlfgnnxpy6lrz6tau946s6kgp6y",
+          "name": ""
+        },
+        {
+          "address": "kujira1ex8e7kj5kh6uxlkyf3rzhgf8q397prcfmyknlqus8r03ptvdxr3samvac8",
+          "name": ""
+        },
+        {
+          "address": "kujira1eux3gka32dhmxpjrzh64crsha9jm60yxnspjhhq2e4phkkwu77zs3ewm6y",
+          "name": ""
+        },
+        {
+          "address": "kujira1ealzuf57phyex7mfv30xmrc2naqz2uv6luusemd3ttkqr3nrvteqa35l92",
+          "name": ""
+        },
+        {
+          "address": "kujira16z54v48y0enzn3vrxphwt47zpt6y3nl3wv2erf5v0suf7hv40t5sxzljpx",
+          "name": ""
+        },
+        {
+          "address": "kujira162wmlrn8ahplj7t4lj5reke99vt647d4t0wyqsez073tycu0p2vqc5akd4",
+          "name": ""
+        },
+        {
+          "address": "kujira1mxlgnfspc4de38nh85t2sz963fk0v40vzrlswkcmvhlpznjvtmqsq9pvj5",
+          "name": ""
+        },
+        {
+          "address": "kujira1m8u8jmhmux8p94f872pk45k55lh5xatn6jttez2hfh2npvlun32q0n82fn",
+          "name": ""
+        },
+        {
+          "address": "kujira1m62uxu22xp5h2x8muln2ylfcs8cup6vktgztvzag4466araw6ffsfxv9jw",
+          "name": ""
+        },
+        {
+          "address": "kujira1u2zq68ajpc82lalkl58rhaj9pmqy7swz9hl56umz2mzh3x9lh6rqxrjakv",
+          "name": ""
+        },
+        {
+          "address": "kujira1utx63kua509ys806g0nu87lpmrppwhfzguctj8p7qr9d8h8cj0hsavaw8e",
+          "name": ""
+        },
+        {
+          "address": "kujira1unjlgxr494m0f2dchkz8sy308zf8zn7wef93a7jzwhunne38pqhspm7xzk",
+          "name": ""
+        },
+        {
+          "address": "kujira1unn3w0rm6kuw8pc98z0v6xw09594plmsgh596ugrwqurgff70hqqkeemdu",
+          "name": ""
+        },
+        {
+          "address": "kujira1u77n758d04afdd6zx04gtl46rspu387zcujx2cqxj427r0hkhvyqpts5ar",
+          "name": ""
+        },
+        {
+          "address": "kujira1a8vux6j0z23ymzl6sxkrx8yfxnyxr728v5tha7jv07qr5kksplksypc063",
+          "name": ""
+        },
+        {
+          "address": "kujira17xl3f6pwjjfnc55jc9qc0ard0pekul4d54wh9yxlywem0sewvjes2hv5hg",
+          "name": ""
+        },
+        {
+          "address": "kujira17fvetnxz4jhx4kh7ue5l90gljxqvp2f0hydymkkkmhav75vrfnlsyaedyc",
+          "name": ""
+        },
+        {
+          "address": "kujira17s0dgea677gk4j2mhfznwhjyx3h50urqxy5pefp8j0dq74tvmnqqy54akw",
+          "name": ""
+        },
+        {
+          "address": "kujira17j9flhxz4tg0zmzppurwzweg4pqgjsllhm76qd5v8wwcfmxn30lsdnrqdu",
+          "name": ""
+        },
+        {
+          "address": "kujira17eyztwfrqgfpf5r2jlzqqnd3cqgcds3g75cxwzwv27x3hh5ndkmqj0mj2m",
+          "name": ""
+        },
+        {
+          "address": "kujira1lp0ydeqxf6w5g4g0d4us4yyhldh7ft3xjdv6ja7xgdt3j9nas9qq68a5q9",
+          "name": ""
+        },
+        {
+          "address": "kujira1lyk3v6ge5hvw3jj9uqe5zjdwseyx5pv9406l3y3scf0n5q8wkdlqyt68fr",
+          "name": ""
+        },
+        {
+          "address": "kujira1lneqp9dg3wj0n9cltqhy20tzq4dzpfgapcgl7lexlsp57mkrkzqqe07e93",
+          "name": ""
+        },
+        {
+          "address": "kujira1jkzac8x2x0s4t2xdya4f455af8purhl8tu4z7hpdcp5nxg9jksjq8ja7xk",
+          "name": ""
+        },
+        {
+          "address": "kujira1s6qagpyv63mh2yy3ucmww0krtu5hg7zxlcghpa48gqm7dgt2nzusc05sye",
+          "name": ""
+        },
+        {
+          "address": "kujira1rju3fvv4ntfjw7v8dnxyphrlhv8x23v0trs6eswcvplx2ykhflvql6ll2a",
+          "name": ""
+        },
+        {
+          "address": "kujira18fgg4hsd4h2ruuedrgs0057rv8pl5dgav77w0qw07wuxfsadmu8s47sm5u",
+          "name": ""
+        },
+        {
+          "address": "kujira1h8rydq67kcjvuc53krsqektcdqkjqzqn8dcskl94400z0n2m423qc5cm4y",
+          "name": ""
+        },
+        {
+          "address": "kujira12xsjc875wdu233c53f6k2m8sn265yxu7sle8zgjwyh07lw6pmn4s7klzf7",
+          "name": ""
+        },
+        {
+          "address": "kujira1fhyhmvqf322ue9zz9pmlwq2t6la6668dwez89sfqnvwdrtr8va4ss40d63",
+          "name": ""
+        },
+        {
+          "address": "kujira1e2j5s58khf6ys506e4kuwrlklmv5k7uu2czxmt49gsej98lmeweshs3rtu",
+          "name": ""
+        },
+        {
+          "address": "kujira16ml7dzkr2eyljv8z6a672mz2sr0wtsyc20l4euwmh36khgq2naeqvzvl53",
+          "name": ""
+        },
+        {
+          "address": "kujira18aaqhsqgkeuqrg5dqz5aryt9zlkgzd80u78g6twxg9wh0js2ug0qafe4d5",
+          "name": ""
+        },
+        {
+          "address": "kujira1vm8yed4c0phn98fc0xg78k4lxku4fhu6z0t709595yw3cmqcyqmqgcsjd6",
+          "name": ""
+        },
+        {
+          "address": "kujira1mn4ukkejhvm46hm28xd593egxlta5p085h43xxjpsqm4dmm2gc5sku8ywt",
+          "name": ""
+        },
+        {
+          "address": "kujira1glc907qtuh52806tzxnw7ng02jrws0evqx8avz2wevera5j4fygq2un5k6",
+          "name": ""
+        },
+        {
+          "address": "kujira1jt67tezs72aeakfznwwqssx737sjpud9gva63lqmlzzw2t4m6pdqlljm30",
+          "name": ""
+        },
+        {
+          "address": "kujira1nfr3esr6qg0e952hgtymkzzscjvfax2kk02dh4x3r5ftgzz4rafqhyzn43",
+          "name": ""
+        },
+        {
+          "address": "kujira1dgwcclnp9lsc9af47h5n56r3hjmlzfg2v5p908lmmhzlqquahhwqrqqsan",
+          "name": ""
+        },
+        {
+          "address": "kujira1p3g20m8kuhg5hwwvsam0325wx25pe7qdxkfa09d8hhka0prrde6s0zwl2v",
+          "name": ""
+        },
+        {
+          "address": "kujira17rxwuum03uuel7llecdeuq08vq4ueq7nycje803t9rvfjqny4apsdgjzdl",
+          "name": ""
+        },
+        {
+          "address": "kujira13kpfcv9u3v0p2dxqa2tsh889rnsyk0eqg2vamlvd8rcee2yq2xrs6xdman",
+          "name": ""
+        },
+        {
+          "address": "kujira1z7jrkfqc4t8st8qck53709sckdkv4k7d2rcxyar9vtw38xf35wgqeywptr",
+          "name": ""
+        },
+        {
+          "address": "kujira12vgc4pt59l2pwatk692g7ytggyy57v4rnkd44ywysvyp3sae7tlqcvep45",
+          "name": "xMNTA-wBTC"
+        },
+        {
+          "address": "kujira1ytplhg6pnpuuxnla2lu6exw3vupyytqnvta5n3w6qmqu6druteasskftjh",
+          "name": "xKUJI-qcKUJI"
+        },
+        {
+          "address": "kujira18ptn4f5kgfrcd94mlfvpjuwqs790hduuua84l33udnkhnvmyy20qgtyeh8",
+          "name": "xMNTA-qcMNTA"
+        },
+        {
+          "address": "kujira1rt0kml2cdmlre79cvjwk6y0upzazlah023sdwe6r6shx3ymuruvs6cpy0l",
+          "name": "xFUZN-qcFUZN"
+        },
+        {
+          "address": "kujira1sr0dzk6g23cvh5vvw7rgu6a3e69nvcw229dcvsa9m6c0vs24fvms45fpuk",
+          "name": "xFUZN-USK"
+        },
+        {
+          "address": "kujira1ndp0nxpfxmh6n445kmh3w5s9ml7c2af7tp674fpvfcl6vyt4qtcqugr0dw",
+          "name": "xUSK-FUZN"
+        }
+      ]
+    },
+    {
+      "name": "Pilot",
+      "contracts": [
+        {
+          "address": "kujira1xdl5drjwzmfescppqje6dmu42m04fehvvtnpyqcvgr88f6dnrakst4y8vs",
+          "name": "Pilot"
+        },
+        {
+          "address": "kujira1lvlxmqrhwfw7cmpq92750s0wdpdc9gvn6g42g4rs52kszh97fugq2at7uk",
+          "name": "NAMI"
+        },
+        {
+          "address": "kujira1h5tlcxvzyq7ggndltmer2jyc5dd8jzkylw3g2dn4agjx7un9fa7sz35t6a",
+          "name": "WINK"
+        }
+      ]
+    },
+    {
+      "name": "Quark",
+      "contracts": [
+        {
+          "address": "kujira1qzu3up50auxhqyzfq56znuj8n38q2ra7daaf9ef7vg8gu66jh4fqd2wd2y",
+          "name": "MANTA - Liquifier"
+        },
+        {
+          "address": "kujira1m96ucsfpt2yy72w09z2rxjdj38y5qd8lqx5jtggnejmdua2ynpnsxyvjex",
+          "name": "KUJI - Liquifier"
+        },
+        {
+          "address": "kujira1l04ged98c7a7s9tllu62ld09ztylwf442qgm4thfgmadrvngeumsz4zrh2",
+          "name": "FUZN - Liquifier"
+        }
+      ]
+    },
+    {
+      "name": "Eris",
+      "contracts": [
+        {
+          "address": "kujira1n3fr5f56r2ce0s37wdvwrk98yhhq3unnxgcqus8nzsfxvllk0yxquurqty",
+          "name": "KUJI - Amplifier"
+        }
+      ]
+    },
+    {
+      "name": "Bow",
+      "contracts": [
+        {
+          "address": "kujira1euap7mtdpkggl478pv03e630gwft3yh4h9ewtdtjmvc7760gs4wsynutx7",
+          "name": ""
+        },
+        {
+          "address": "kujira1h356yzzk2yw7q5s26dewdgaptw05fxplgmxdxcfqcatjyurckuks6zfay8",
+          "name": ""
+        },
+        {
+          "address": "kujira1nyygwntd5g6jjtng0xqs82c8p7a09fjkmtd955fq8xc97fvn9p0srzxter",
+          "name": ""
+        },
+        {
+          "address": "kujira1l0dtky34pk0plaj5zxprs2zeg2977fh6ef4e4kpvu7695xqf4qeq9ztj6j",
+          "name": ""
+        },
+        {
+          "address": "kujira12z6y4jgnws88sultpwj23r0n6e844gnjnvqyrpwkdstmy9ts57mse07n6y",
+          "name": ""
+        },
+        {
+          "address": "kujira12uu0rch5f8khm0kkpcnuqxlj9wq73nymjllrqsp5x642t30jvlfqr7lkkn",
+          "name": ""
+        },
+        {
+          "address": "kujira1c4e2zk4z0anrufjh64gxtse6e4s5g52fe2ja8ke3r9e0pvpd0z0qws8zsp",
+          "name": ""
+        },
+        {
+          "address": "kujira1vvuw7veurt4w82l68deexdyfvt8ktv64x2x3amrhwy0x05hf8yls905rny",
+          "name": ""
+        },
+        {
+          "address": "kujira1lyyeyuw4qgan6nz45thw2m0nmxa457uz7cp9dqw5d9a0h7ccek7qavkm6g",
+          "name": ""
+        },
+        {
+          "address": "kujira19a0wethewg36vny9jremekzlx66lwljp2htrhe255mp6djv652dqsu2l76",
+          "name": ""
+        },
+        {
+          "address": "kujira1ul00h0a2kgcg9x2yfa86wj9qguhyv7jmpjpw6ztt24j9mn9xjw3slawyc8",
+          "name": ""
+        },
+        {
+          "address": "kujira1gel5fcfm4xknfd4j9m2d8smf3dm2jq75emu7n5g697la95d0ce8qqmxl59",
+          "name": ""
+        },
+        {
+          "address": "kujira18sek950cg92gd0kvpj67dfg6p7kee6hzw92etcf2jgufr3mttvaslt5sal",
+          "name": ""
+        },
+        {
+          "address": "kujira1776ux77z9juxf2x3mvt4hs2txauynkzngn4l6zc97jze59rykxuq7mgxjw",
+          "name": ""
+        },
+        {
+          "address": "kujira1vj36ntsqd3msc69lxldcv9dd50jngknmael9e07rz4fpn5kyq0jsglvz2m",
+          "name": ""
+        },
+        {
+          "address": "kujira1xd8hqs8fxzgt45ghn040mj5pmqem94d92n6zw8yyslznq5xuc9qsvfkf76",
+          "name": ""
+        },
+        {
+          "address": "kujira13my0qtm2a8jp0wg8uzg49tyn4zcea8scy3dc7ghn8z9eys08yzls49ymdm",
+          "name": ""
+        },
+        {
+          "address": "kujira1zxprdpgqhfny895wxhljdjurwnzvtnqfgjrx7y658f6htradt8dsudj2up",
+          "name": ""
+        },
+        {
+          "address": "kujira1ac234h8zhmc3f3d8e50szd0d6gnhkyp34muvc6yhvkf6z6hu39csx2jwlu",
+          "name": ""
+        },
+        {
+          "address": "kujira1za77dulna9nykns9qvgh0v2lfccnqk9s2z5r92ngzm9q6ucff0vqc5lcaa",
+          "name": ""
+        },
+        {
+          "address": "kujira1n4jfv39hzv2dtshzv6gj4hp8rkdy5rrsr7l84lc3x9cahz4v0umq24q3lu",
+          "name": ""
+        },
+        {
+          "address": "kujira196yp2agkqa4fqh0asg4lhn53t7fuw5fd8p3avktvy9j0qxf5zlmsz25v0n",
+          "name": ""
+        },
+        {
+          "address": "kujira1keefcpmuszh473a2lvcuwm3z82wcqcteep0zkq4skd4gg6xetaasrjdx3c",
+          "name": ""
+        },
+        {
+          "address": "kujira1mxav5chhnkktx9hatu8mmud3a424aaysmplqh5r70gcl8jygt42srqvlwj",
+          "name": ""
+        },
+        {
+          "address": "kujira1v2f5ahvhtkn5k5a3jlf6qeqmhzr55ne8724cdnpapt6dva2vgtnqxwzvsk",
+          "name": ""
+        },
+        {
+          "address": "kujira1dp7dtxz2wxegw8sl2q8c5nyuzanqskyddh3hvaka3g8uv0asa63qx49ej4",
+          "name": ""
+        },
+        {
+          "address": "kujira1qx3hcr297qmgjt5f6u9peldf4phxqufvmew8d3eey3ns29e8qp3snj6jfu",
+          "name": ""
+        },
+        {
+          "address": "kujira19ca3j7wj672hnvzs7vj73hlt0u94zc0lpehkx8w5g8crm0sfx4nqvt44f6",
+          "name": ""
+        },
+        {
+          "address": "kujira1jvtzxuvcctdf9cza0h3027l98hk3f4f60gacmvjw9qnnje4t76psdedgqt",
+          "name": ""
+        },
+        {
+          "address": "kujira1ckwmurez7pz232ht30uhf9nhzzd5fsms3f3fzd7vexu9u54xr8pq84yps9",
+          "name": ""
+        },
+        {
+          "address": "kujira1fwx579j2c2g260mcztqf6pvn7kqr49hl63u976wdn2u78xu7y8jqhjwnw5",
+          "name": ""
+        },
+        {
+          "address": "kujira1jj4tkucqrmtsya40gdhkh5h2hdkldhjv0r8m6ysvlphl8fl632pqtgx2kx",
+          "name": ""
+        },
+        {
+          "address": "kujira1vj39mdwekxznxxa97fv5gt957cghfdqhwju8fdv5ysu0x6vsyhps4zmqjl",
+          "name": ""
+        },
+        {
+          "address": "kujira1av284rnqh6s0l2lwdqgpgz8wuva3wh9lkmlsupjd9escn5v4fels6kwc7v",
+          "name": ""
+        },
+        {
+          "address": "kujira12tpc335t72qtrjh64ccdydzsr9qtswkqn72cyvfj4d5hmtgynphsv4xjtu",
+          "name": ""
+        },
+        {
+          "address": "kujira1668q6uthdqw98q007h67mmjtcxkz33dfd7qzlaghr3nnu0986lws35698s",
+          "name": ""
+        },
+        {
+          "address": "kujira1ygperwf0dc9ng2jffj0pwnnray3rscn9el6d78qjtt25qwgqukqszmdwtv",
+          "name": ""
+        },
+        {
+          "address": "kujira17djzq5x5e5zm9q9zlp6dtxdt9p8q2zvj0qtmjs0wrxm5g9e2vf5q9d6y2t",
+          "name": ""
+        },
+        {
+          "address": "kujira1el8eh78r8g6dyhrp0t6kffyyemfpu52xkx96u6qhwnru5ryg6t9su9az2q",
+          "name": ""
+        },
+        {
+          "address": "kujira1u8dluwa4a83q7anz0cgpmma605r07a06f0789ajcl8l0xjrplqss005cgn",
+          "name": ""
+        },
+        {
+          "address": "kujira1ghc448g8c2prjqwg9gwekx3z9gp84nypkd2zah5pnexwejkj7peqqr37eu",
+          "name": ""
+        },
+        {
+          "address": "kujira1xtaadmh06s8u3z5mypp8qayhrnxgga5wr88s7raram4rz8zu37hquf82wk",
+          "name": ""
+        },
+        {
+          "address": "kujira1w2tzxxsz44gnsf7m7q9xxe04panfrsnyhq33mgu26mddzcec3nvq6vh5c5",
+          "name": ""
+        },
+        {
+          "address": "kujira1h75predtjdm2e7u8cuvqs3usc6xs2mxlkcr20zsshvw3qap25frsr4z949",
+          "name": ""
+        },
+        {
+          "address": "kujira1xgjefq7fs4yj29t9gk0t9esgw52s68j83yeac3ru2mefdp529qsqca7hhv",
+          "name": ""
+        },
+        {
+          "address": "kujira12506pfme6layua70svszn2xza0pt9mnqu2u24lszrdyywmpvnw5qfz8sfq",
+          "name": ""
+        },
+        {
+          "address": "kujira1d4h7hnnn5na2zy9lh7k4atjscj9sxtpj7avnyelykgd22e5kyh2qpnsd5n",
+          "name": ""
+        },
+        {
+          "address": "kujira1n648rfqqvjxm6c7zgfnfqay85rkapgg0z7da9pnmjazz5m5d7l0qxdtq90",
+          "name": ""
+        },
+        {
+          "address": "kujira10sx8wxzev270zrmpq6z3asgpurdjfh9f6rwtgt55mar9m6gtw40s9nfxcy",
+          "name": ""
+        },
+        {
+          "address": "kujira14qpyduhanevay6rhk3z308nwjxa83a8x37kmn5rct5x6kszj3gmqpuq7m6",
+          "name": ""
+        },
+        {
+          "address": "kujira1kgpsdn4gh24fpe5n8k4tvs5wn5s8w6825ewexkk7j2hq4467hf5s7qc23l",
+          "name": ""
+        },
+        {
+          "address": "kujira1kupjzlp96l4ypt0fdpse8slmkdkkz3g0t5evy033va0gvtw867sq0cm6q0",
+          "name": ""
+        },
+        {
+          "address": "kujira1zr5ywldgav8tnlplw9wnu7evp66xvp3ttymdg2jnfgaktcw9lqxs8trkpc",
+          "name": ""
+        },
+        {
+          "address": "kujira1y0v5znl0ucc6nsdalr9xeg0r3zyw44yn0uyd8tsgc8gl4j8stjcs9vmmr7",
+          "name": ""
+        },
+        {
+          "address": "kujira1nxfag552cng6lwf2q3duyepgvenr670ngj8uljpeydy0rvftgt9qkgd6sq",
+          "name": ""
+        },
+        {
+          "address": "kujira14sar6zdyljp7t9u5zwcwcjrw98kcmqq8685sz7ezfknvauqg23sqrmr6kg",
+          "name": ""
+        },
+        {
+          "address": "kujira1r0sn3fcz2lda7hvs37rchnk4pq6jt5hjeqw7dcc765v39rhmv0tqj59760",
+          "name": ""
+        },
+        {
+          "address": "kujira1059pvpwgg9krqal5kwhnul47heekmuh0uj7ctns47whqegqj5l6q6nvs69",
+          "name": ""
+        },
+        {
+          "address": "kujira1hrvxn66u46r47zxsd45jecvuyr3munl2d5xle9gnltpge3dqh7sqd64znl",
+          "name": ""
+        },
+        {
+          "address": "kujira1hmy36p0a87fsv36l8vdmy5uaka69j392s07qgnc5aum9cg9vj88qq8tfgh",
+          "name": ""
+        },
+        {
+          "address": "kujira10y2sxew858txsfufrv366hkdm5lgn8w6dkhtxv8mdsmh7z8yuzfq9tptmz",
+          "name": ""
+        },
+        {
+          "address": "kujira10wn7s0j66f33kp8rg7cluh9mghkahd5wezkx84wn3kf0cvh2nefsny50r4",
+          "name": ""
+        },
+        {
+          "address": "kujira1hfj06505jjk2ut5a0j6f5wx04pj2s05qk8nydng7kznkuzpe8w2se24jqx",
+          "name": ""
+        },
+        {
+          "address": "kujira1hs0fmdp9m0udkm7f63z9l92c5z6qa44hg7gcn3kwwrcn8nkdq7vsx79u97",
+          "name": ""
+        },
+        {
+          "address": "kujira1vm99wnr4rpqtcyh4fw6q277x2j75r2q8yet3azd7fjecmst7ftds4vhzcd",
+          "name": ""
+        },
+        {
+          "address": "kujira1ww9hyqjzuz7c90hhfkqrucnjtu2tj9myvnfxlzze92mkq9pvmmps4zumv9",
+          "name": ""
+        },
+        {
+          "address": "kujira1atnrjnyjm4u2znshlt48nwyeqtfyzuqseyj59lylvkvd4dtevdgss6jn4a",
+          "name": ""
+        },
+        {
+          "address": "kujira174ayynr8cjea63r8a4xj84kqjxlfa0e0l4jnk27p3hyvdk8z34eqj6gn9g",
+          "name": ""
+        },
+        {
+          "address": "kujira1ywlrdpqymukghjwhfyp2n98r49j56wej36n4l08egkdlwj4fn87ql2l2ey",
+          "name": ""
+        },
+        {
+          "address": "kujira15l8396c5cnvlu7qyzva9yvj4gm8dzlnk999ss4qknm74ytm3v7dsawt3sx",
+          "name": ""
+        },
+        {
+          "address": "kujira1mjdmut3vq7n7zv6p9kdkdng0zpk2286qww0yy0ay4e8cvxd5p2zqvh9aqs",
+          "name": ""
+        },
+        {
+          "address": "kujira1a5fcczk37kks0zkg9znzf8pef83evwm230rejc8zmefrc48per5qcfwg65",
+          "name": ""
+        },
+        {
+          "address": "kujira136rwqvwy3flttm9wfnc5xgnlr6mu5k8e2elgzs2hdhuwf50w3l2qp807cx",
+          "name": ""
+        },
+        {
+          "address": "kujira15t6pjrwvsgszgp3g9jwcgkvq9zawur6d2ncz7rzn9pc4ns9kudssxhn9v7",
+          "name": ""
+        },
+        {
+          "address": "kujira1kgs5gafvv8qmyf8r2vu34vhrtc22jeyt2m4lrn5sa4vywgn8h6kqua5rm5",
+          "name": ""
+        },
+        {
+          "address": "kujira1uamjserhcm82ek775wtt2q9vfkc8k2de4zzxh25xqjzxah4naqjqdmtcs6",
+          "name": ""
+        },
+        {
+          "address": "kujira1rpqhczdrgaa6w0h9fukdcppme3074zcay8ge8lazwefdawp03vwsnpc7ya",
+          "name": ""
+        },
+        {
+          "address": "kujira1daf7z9pyd7cwfmqd5tjnqqgsc0naus60cpn5e6ukwuqd06ywen3qy0s525",
+          "name": ""
+        },
+        {
+          "address": "kujira13ta4a6cu29na9dch3rtyqasgx57ju3z98530cet46tn5v7sx6k2qg7g3zk",
+          "name": ""
+        },
+        {
+          "address": "kujira1kggddmdvjjxl43luez7dp9snt96jwyj05k5hyxzstvj886u6entsu2na4z",
+          "name": ""
+        },
+        {
+          "address": "kujira1qxx58hln33sgasp5t6tdvhvwacqvkngq7y8mj0pzxhjy6ap9d2qs6u8jk7",
+          "name": ""
+        },
+        {
+          "address": "kujira1yncutssgh2vj9scaymtteg949hwcft07c6qmgarxnaf04yesq3jsn6g2uv",
+          "name": ""
+        },
+        {
+          "address": "kujira1snkjjse7z9m72pcegjhw8ggqgdswqwuguq07f2um4ypthle9h47qcz2jkq",
+          "name": ""
+        },
+        {
+          "address": "kujira14wv3whn3v9sgf8r0dm7a46v7m7pukhs87x73e0ude3ktuzztfj9qxndumz",
+          "name": ""
+        },
+        {
+          "address": "kujira1qjw6s2l0j54esx8swmgnf2509ydxqur53wna72ajyqlu3hrdrxgsf4d6jx",
+          "name": ""
+        },
+        {
+          "address": "kujira1qmuthgsuvwtgw3dpddrvxjz09lt36zzurl2v657kmr52juekxarsaepvrx",
+          "name": ""
+        },
+        {
+          "address": "kujira1gp35at6c4t4pdeslyewf3l7x5hw6qfls7tlqg4dpp6pepc89zqequm8t8p",
+          "name": ""
+        },
+        {
+          "address": "kujira13p352kxfntjkvl0698za8hsfhfxz05kg9h9zxcwyjq72eh8wjpjqr9ugen",
+          "name": ""
+        },
+        {
+          "address": "kujira1zdedwnk5e9axmg5efpu49hy6v06ypu3putvmu86jaw5rpzztqqks4x64f6",
+          "name": ""
+        },
+        {
+          "address": "kujira1ytwhduql6krgdp46xr8m9pt79dhdta0n23d5c00v7xxe5ru0hmvsp9uh8v",
+          "name": ""
+        },
+        {
+          "address": "kujira1x5987rr6tn4k48rr45pcthr8jjershe984rj2vaxzxqsl650rl2q0a2cuk",
+          "name": ""
+        },
+        {
+          "address": "kujira188p624ykuepun8h8kjmcfs553mz2jgeanetyqv7l6xltdld497vqespn6c",
+          "name": ""
+        },
+        {
+          "address": "kujira1xnyrh5tyaeu5vq8ylamtrp06z9zsxvxqsr5n4h7xy50ztwvkt69sqv7mke",
+          "name": ""
+        },
+        {
+          "address": "kujira1t8r48s0d7g2unxa9x58c0mqdml63pyxrkhxm6flqae8y4q4xz37sj0ch4d",
+          "name": ""
+        },
+        {
+          "address": "kujira1t7n87wexjcg348d0s06kjd7nd2w37ergtd2lx24uffka7sc8l2qqtf70hq",
+          "name": ""
+        },
+        {
+          "address": "kujira1ldsj2f7t7tw0g52f0gmfpm3jjm92nut30829jjypt3p7cegurzfq9frmt4",
+          "name": ""
+        },
+        {
+          "address": "kujira1vvk3gh7jxp38vn5rs97zj4h8s5mcdf6hzqfh8tu5enc2la6p298skkky9k",
+          "name": ""
+        },
+        {
+          "address": "kujira167gut7dskwurax8an630m3yy2cwa2fp3kmcpdzucyy6ppg7njgyqhl7w50",
+          "name": ""
+        },
+        {
+          "address": "kujira1uylse4qd3nyjm2h9e9v0walpf25e3plcp8ut94ggatk85q44vcus9ztdxl",
+          "name": ""
+        },
+        {
+          "address": "kujira17pfjnng0j8nzkn0kyt0xsfpwj2cfft4yqxv8dmkqzl2adsn9fh0sc4rddu",
+          "name": ""
+        },
+        {
+          "address": "kujira1324mahmnjew4rsavkajsq047yc5kgerqy452jt5c2tr5f2dd7fpqflcqw7",
+          "name": ""
+        },
+        {
+          "address": "kujira1ngqlypl5h0mkgxmk4why878eq4y5yh6yhdtrw8hdxfz202xluzrs097qn5",
+          "name": ""
+        },
+        {
+          "address": "kujira1mve5x6sfha5zy5pvujkjg9ymrkz6lxpkk5wvpkfw0pp287p772vszs2pnn",
+          "name": ""
+        },
+        {
+          "address": "kujira1l03eupqny6r2y6pr6lcktc3q33erxykr56ms95llptxar4jaq0psvml87j",
+          "name": ""
+        },
+        {
+          "address": "kujira12knqz6rnf7jujyhnq7lvreyeylnts0n0vjfax4gnuvhsu5a9dm7qf687jv",
+          "name": ""
+        },
+        {
+          "address": "kujira13y8hs83sk0la7na2w5g5nzrnjjpnkvmd7e87yd35g8dcph7dn0ksenay2a",
+          "name": ""
+        },
+        {
+          "address": "kujira1337sclk2nc6srd77w4v8qule0nv9r70mrt56r2j8zak3rlg6xc0sl27tar",
+          "name": ""
+        },
+        {
+          "address": "kujira1uchf9h2suq6a9a0ksyp5rh9536uqxydswm37sswa888kxxx2kqgqsx3n6h",
+          "name": ""
+        },
+        {
+          "address": "kujira1xwvvjq5w0887v2vz4e83kcu38s0jq8q8lqa3z5hxm295q7y4uejqp24la7",
+          "name": ""
+        },
+        {
+          "address": "kujira1s9w2r9ldh54qcj8zg87egtf44g0r7xnw2auumv5k629vulqq8nps32qstc",
+          "name": ""
+        },
+        {
+          "address": "kujira1hgq0fgqnv0dk2r474pfax3va86wfh9ffgdhx6q6jls00g7nv8vmsx2jnjt",
+          "name": ""
+        },
+        {
+          "address": "kujira1cchseys2su3h79tplt0vaqvd04kjqkf8zygrsg6fjekxkr3y500qk4w2ll",
+          "name": ""
+        },
+        {
+          "address": "kujira1g9xcvvh48jlckgzw8ajl6dkvhsuqgsx2g8u3v0a6fx69h7f8hffqaqu36t",
+          "name": ""
+        },
+        {
+          "address": "kujira13a7yxnw9wvzsh7s59c2sm642eps3jwlta5h2rwtag6vs67rna5fsykqca7",
+          "name": ""
+        },
+        {
+          "address": "kujira1u986p79p6x2rudytvkt2k303y65dukcjn26clvejnw63ns2wenvqj63mhm",
+          "name": ""
+        },
+        {
+          "address": "kujira1u7ndnyf7umkk70309xkdyk4jjdhwhzj3el3xal72qmm6lwkelplq85zxfu",
+          "name": ""
+        },
+        {
+          "address": "kujira1spumcl9yaujc5lycnd6lxph4nwwdfx4tdsvmwnsxle7ed6tecc7qc82zd5",
+          "name": ""
+        },
+        {
+          "address": "kujira1s4s460gac6g8us9v4rtea3fwye849kxmnwamjzf2rdscn8sylcgqfcqchm",
+          "name": ""
+        },
+        {
+          "address": "kujira13l4zelu5r0l640t9xuuw5taehwm0dh9fj5ypfelz3m0zwa2rr64q5h4tln",
+          "name": ""
+        },
+        {
+          "address": "kujira16yld3l83w5fepqydryet62wjqnrvfy2npy4fvtm6dy445e7fx83s6hhu3t",
+          "name": ""
+        },
+        {
+          "address": "kujira1rq0xjlelnsk99npcc542vj7n55yhwqee024c8pygknplear3dk2qpkld2a",
+          "name": ""
+        },
+        {
+          "address": "kujira1dj2s8uvup63fsmpfdfpmu570es4whswp806w0p6usdamtglhwvfqd5jx40",
+          "name": ""
+        },
+        {
+          "address": "kujira1wkkmw3376dd3k5fyxy2fxdzcrradfdnpcqz7h7es5axfxywju5fsl5syaa",
+          "name": ""
+        },
+        {
+          "address": "kujira1nxq9hkkuh7qkmklua2ejezqs296j2h202sfrz0w3ggvz6sj2g5vqlp3x6z",
+          "name": ""
+        },
+        {
+          "address": "kujira1fzjfcy58vh6fx0qm8urmvul9d45ed8v787kdve9rdmltpxels00saksv2m",
+          "name": ""
+        },
+        {
+          "address": "kujira1tusycaz084ugfr87spy9f5gu8cxr0jg4ew2g2396lk3ft6af4cnsxdwgrf",
+          "name": ""
+        },
+        {
+          "address": "kujira177mld0qaefvkwkcu2m5vv7u4rxf6ghvgcez0wdr6qxfcu886tz0qfcnecn",
+          "name": ""
+        },
+        {
+          "address": "kujira1ll96qv70frd5fyupd3jzfgnzs236sv3f8jy98cm7ckpq2apq874sun7s8z",
+          "name": ""
+        },
+        {
+          "address": "kujira1ds75r7xartfsrgaq9wcdwdh382y2asvs68fplcamzyl0zl8rx52segzaee",
+          "name": ""
+        },
+        {
+          "address": "kujira10ejfy6funvncwzz4plcfkjr6xsp0w4c35hg38slvfup9lqazhvjsgttshu",
+          "name": ""
+        },
+        {
+          "address": "kujira1chfsnjzfjvfv9tdjrxxlnagv4m6s8aenmcrmzvtd8pjcns4qnalqdazdxt",
+          "name": ""
+        },
+        {
+          "address": "kujira1uj7qv8kfgjjw2vv02vzfsjk2xmmzsp36eap59nf7nhy7xjhyjc0qmcfe89",
+          "name": ""
+        },
+        {
+          "address": "kujira1fnsda4za0njveec2sjwgwfku4nxw9m6mgzyy2vds9rvwx9l4sjdqlqwg4m",
+          "name": ""
+        },
+        {
+          "address": "kujira1vdeazs5meer45p2snffc73kg27sqzt0fwulzzem9x7p6ca7yrh0qvfpgcr",
+          "name": ""
+        },
+        {
+          "address": "kujira1cdy6aje8zszx5vryttkkm5rn9g2n53ltfds753fsn63m09cmhx0sgp6v6m",
+          "name": ""
+        },
+        {
+          "address": "kujira1ud4r8uzelwe4h6kv4enwp80funsrfhlwtlvyn7r89kr8v7p0w87s7dlz6e",
+          "name": ""
+        },
+        {
+          "address": "kujira18zrhan2zpz4pxlry73xwqmk9kg4gy8qx8cry63qupyj4k8yjsnzsedrdxs",
+          "name": ""
+        },
+        {
+          "address": "kujira1g7597zvu8kte7jyg8e297sj363qwyp5mw4hr9cmv49r3dhv599jsdpx9qs",
+          "name": ""
+        },
+        {
+          "address": "kujira14n9666axy7aq3qtmunvrx4jy23xee2wun9w83wprdck0xg5ye8kqtmdnm7",
+          "name": ""
+        },
+        {
+          "address": "kujira1uy45sa36z6tjy6d7f8k8s5aj6fxe7ef95ffct30xzucsqkshn3hq42fsw4",
+          "name": ""
+        },
+        {
+          "address": "kujira13t2d80s8a9lnzfzq4n6e0dde9n7ans50cuuv6t3ahh5cqudxvueql4ynp9",
+          "name": ""
+        },
+        {
+          "address": "kujira12jayn8m8fzw9jdknarj25qwatamnajcf0y3gyxlg56qavt9c6j3slh5ghd",
+          "name": ""
+        },
+        {
+          "address": "kujira1742pe93mxm0cwqjxgxh6th9sspdrluqvw9pha9q69eeatue4x5xs0wdq2d",
+          "name": ""
+        },
+        {
+          "address": "kujira1fng8pgtmwacmdqudeg7sl6jkwea2zh46rt46fkrdmm75p93pt3xs3prww5",
+          "name": ""
+        },
+        {
+          "address": "kujira18lhugzap20ndlqr5j2p86yk4pxpe9jjuac05z0ypxuwn3mm5vjhsjh4etr",
+          "name": ""
+        },
+        {
+          "address": "kujira1znx048dcc6arqfw6kpckl0k4ts2h7cdx20nk22wz2cxh5vle3wxqknk238",
+          "name": ""
+        },
+        {
+          "address": "kujira1gnftck9586x0nhsqsj99k9zednl6tx4kezu9hpph0u6jtqnafpyqxha3me",
+          "name": ""
+        },
+        {
+          "address": "kujira1h929g9e9vxhc5y8v7uexdrncacxdatjupr67velewafwepfyfaaq6s7l3v",
+          "name": ""
+        },
+        {
+          "address": "kujira17x2v39aut0paj5d6wc5jxvqqxrdhy9kvca4y5xn6vsfpsxkgc6gq7n4tg0",
+          "name": ""
+        },
+        {
+          "address": "kujira1gnvja05kkmpeh9dnxl0c2p4sde7fpsy2r44njzyqgpsf72nqs78q3gzpzc",
+          "name": ""
+        },
+        {
+          "address": "kujira10qyzrqaza0f593cmnl4sc3p3nhqqakn9j56d899u723pznxpn8us6cypuw",
+          "name": ""
+        },
+        {
+          "address": "kujira15pk8c09vcsgsdq4xlh2qfqxtu2r8pgdy7nggkqj8p3h2phke80pqwnvtzk",
+          "name": ""
+        },
+        {
+          "address": "kujira1kc90tgn4ucvdv4c9xycktanwz2lna0nfel6244ylqjvhaetfntusnmyu3d",
+          "name": ""
+        },
+        {
+          "address": "kujira1h9f3k54j060pzlnea8ep8qfymsmwl5yhwc5hqept5p2esqzve7tq2ghnm4",
+          "name": ""
+        },
+        {
+          "address": "kujira1kw9jy5gr0f6h0pdvuth7qcmap5anuyhfazjf4rzcqylrtu8yvkysf2lkfe",
+          "name": ""
+        },
+        {
+          "address": "kujira156h2t7vwh74d6l5f095vwq000cc5ydvg3z4ez8x4cjzk7eh0r9zq4pcdag",
+          "name": ""
+        },
+        {
+          "address": "kujira1jsjygyj8hwa4f0p9wwgct4yzmzzexe5x5u6l40l7ty2qzwwwsemqavhk3x",
+          "name": ""
+        },
+        {
+          "address": "kujira1txhhn6yd2thvu7ja5uq3qyezlu0xct8u76xy8s70vezj57l3htpsjwlp3j",
+          "name": ""
+        },
+        {
+          "address": "kujira1q8zj9rjyk8md9slvtwxvhduyq5ma7c6ksfvgxnklg6tfpj4vaf0qw4ve3w",
+          "name": ""
+        },
+        {
+          "address": "kujira19kdkwa5y4lm3tq62cmxf46pmrqvke5ns66qjw9wfw0sjwvydhdzswakr08",
+          "name": ""
+        },
+        {
+          "address": "kujira1cpdyhrkwdnz38u45el3zq7007at9dm6h05tc36zpxvs6vrdwzrrskt0tgg",
+          "name": ""
+        },
+        {
+          "address": "kujira1eqd96322ec258w7k9n9cfqkusrlvzwv38jkph3qs720egdv0epmq70j2zl",
+          "name": ""
+        },
+        {
+          "address": "kujira1qvvnu5z275s38tzlh8uq6gl3688nqjr7z7hlkmx3r7g5chrl3eksma0vnf",
+          "name": ""
+        },
+        {
+          "address": "kujira1p7w9ncnnme9yzzhrvzv0hnsa5u5ga06v0ckt7lq9yfap04hc5k9sn2vf6w",
+          "name": ""
+        },
+        {
+          "address": "kujira1y24jwsv84lnuv5j78qeqz5ujjpd058qsft7wfc0nk9jvycugm32sqnq53d",
+          "name": ""
+        },
+        {
+          "address": "kujira18mveas6xseaqu3fmukwv2ac6mp4hszk08lvyamedytjs0kxm42yqs9v89x",
+          "name": ""
+        },
+        {
+          "address": "kujira1gz2kvfw7hpds9fvygwkj64znl3a9pw697g77cspcq5y4vj3ru45s7qc0rd",
+          "name": ""
+        },
+        {
+          "address": "kujira1fk2tk2z59r7dhh36ydu0vzfmzqasy63tm2an42faxkfpnw563snsj9pk7h",
+          "name": ""
+        },
+        {
+          "address": "kujira1t4mr2xt4ky4mfwcy752chzlquam3hzs44mt8vwyec8mvypmzxu5s90vamt",
+          "name": ""
+        },
+        {
+          "address": "kujira1vqdyup9zxxl9gqy5hwh593vvuc84lstldj7qzt7fylf3q3e3uemqlwpg9y",
+          "name": ""
+        },
+        {
+          "address": "kujira1s982qcjyes4753xfxvkvscmcqsd3qnpys926gxly0tvs6en45p4qj0g5eg",
+          "name": ""
+        },
+        {
+          "address": "kujira1smfdnww47xav4nn849xphku3gk3xp7a24fk533dce8masnsz4v8quklajx",
+          "name": ""
+        },
+        {
+          "address": "kujira1n92swvw9ppykdc33r979a9yuf0efc0du7awj8wufc06wu5j5m2qq64zx6u",
+          "name": ""
+        },
+        {
+          "address": "kujira1526yxrcq2ntgrk8rqcs5hz3hpzxwkz7lgaq3fjyd3s9uj25k4sgqvceym9",
+          "name": ""
+        },
+        {
+          "address": "kujira1lz62nqn40ram7wt6xuuf4x535g8y62s03cy4h9wp66dcw97lyq9q20j0r8",
+          "name": ""
+        },
+        {
+          "address": "kujira17clmjjh9jqvnzpt0s90qx4zag8p5m2p6fq3mj9727msdf5gyx87qanzf3m",
+          "name": ""
+        },
+        {
+          "address": "kujira12nlfhll9xgf5jt8wz4uuzjzf2sxxkem6n2tkx24049wqtngrkumqptxh6n",
+          "name": ""
+        },
+        {
+          "address": "kujira13g2eelkf9q4md4xx52ylqvlgpccn50f2vyu05eazufd2g4jatmhq2425pq",
+          "name": ""
+        },
+        {
+          "address": "kujira1utsu6fpmflx26hp0n5df0zrjaqyvul0zy9dyscx359gh66hz4hyqxk2py8",
+          "name": ""
+        },
+        {
+          "address": "kujira1de20zsr74vvr9r6twj9fhz54w6rvq0269yyt4crtmx44pstf3rrq2cl3re",
+          "name": ""
+        },
+        {
+          "address": "kujira1622xuv8unv22xzazljvqh8uukcdz3yzmrp6axgerh7vxg4kum5tqcwcqmv",
+          "name": ""
+        },
+        {
+          "address": "kujira1vcmh95lje5dln782pxckma65eujs4sv960w22whgsp7a2ajsc6lsvnlhgd",
+          "name": ""
+        },
+        {
+          "address": "kujira1k0rmx2hlw2f6arsqteryf4l65gk0jyxv6rt04ecz6jqy9f70ujssueqqzf",
+          "name": ""
+        },
+        {
+          "address": "kujira1x956j3wa3cxa2r55wzm8mn2fjppjkaavuwemdzu97y5tr9p9pcpqlfc87d",
+          "name": ""
+        },
+        {
+          "address": "kujira1aqg6kq58ej309x34yysfplrm0mj4chp35d4qjc7v43hzrv9835sqhlhjm3",
+          "name": ""
+        },
+        {
+          "address": "kujira1xdjt8r39nvm03fs4d9cwyw2sks5dahs52msza59y4vevdgdwhtlq9e3vvg",
+          "name": ""
+        },
+        {
+          "address": "kujira1xmvydax6s976h23duypllzluc96e87mpxsx06zex8kutx4yzshyqsnqr3z",
+          "name": ""
+        },
+        {
+          "address": "kujira1dmgykv4uedy8cuf9qelrz2mv6uv0stu6wdyv2x03zsn8k6evqq9qydf6d3",
+          "name": ""
+        },
+        {
+          "address": "kujira1frkgelzh9zlxta5am49fvu9wsw4dgftkeqysa0fm95ywmfq2349sekc9cw",
+          "name": ""
+        },
+        {
+          "address": "kujira15w6jhxsv924mn9cfr0qg9z36hltmw4rzd68x40d9re6hzyhslumqjw9zqd",
+          "name": ""
+        },
+        {
+          "address": "kujira15z0kndayuv0hglsgw02mylthf54wqn2q76cgn0dfkvalfrw6tl9sf3xerv",
+          "name": ""
+        },
+        {
+          "address": "kujira1u8qsccjlpjnw5z4svdrd9y7nqrh7g2e6sn7cupfmmdcstqjz0lzs8kfx2s",
+          "name": ""
+        },
+        {
+          "address": "kujira14a0r6ntvztjppzltyw8zhmmphjapwq0u493782n6t9djr8hrzdcsscxwz7",
+          "name": ""
+        },
+        {
+          "address": "kujira1xr7m7vzdpd4nwwuwpp34nyjrrpsfjgkpzjwq7vpvmfkrpacumpysfz7ef3",
+          "name": ""
+        },
+        {
+          "address": "kujira19vmgdwz0p9wzfmeje6x9cw2rhlsdwysxm86k45l9xxw5t53pxg9qmlqnqp",
+          "name": ""
+        },
+        {
+          "address": "kujira1w0sjhum4p95av6pze3ts2lyejq0kxj87pde422x43z9mazgxrvsskhf6hn",
+          "name": ""
+        },
+        {
+          "address": "kujira1fg7wmsde7ygw3pm6hqmd29cdvp947anajmunsvk0guvjta3md25qdqk4fw",
+          "name": ""
+        },
+        {
+          "address": "kujira1xdqpkc7lcydhm095qxefqwprcynjfzzd2vsvt45ytfcj43djhmuqtgafll",
+          "name": ""
+        },
+        {
+          "address": "kujira1kxjqngkqxv43nk7r3rnp4k28yh697atyydu83j0hp7gh3ryfxnvqa76twh",
+          "name": ""
+        },
+        {
+          "address": "kujira1hu7uw5unyr5wnc5shkg2sfflmnkrx38hu3k5l0h3welm3mc9x82qhg425v",
+          "name": ""
+        },
+        {
+          "address": "kujira1yps6lf07smvq6th3f77hspj8fcj3rz8n52wgdu6j4j867runy95qd4clmz",
+          "name": ""
+        },
+        {
+          "address": "kujira1ngn4dwwwv25t38phsv3ulwckm4kf35v9dgq858x9q5gj6e520jns537m3a",
+          "name": ""
+        },
+        {
+          "address": "kujira10ecrs8u7l3stdqvv9yjhcwa7tnqkma27s06vq6zs75dk3evk0u2qzruunt",
+          "name": ""
+        },
+        {
+          "address": "kujira1rkurt0cxe42ml0usj3cm3ycdxg3z8afw4rllvu0jyu9rqmrdj6us2u0wyv",
+          "name": ""
+        },
+        {
+          "address": "kujira1a3vvzsjwh96zr2j0h844nqmev4h7p5m2fgl98mndn7r6nexcx5kqher94l",
+          "name": ""
+        },
+        {
+          "address": "kujira1wjkcghnhc02407jhls2acu7kguaz5445vsp97ljsuh6yer7epwkqrdf2t8",
+          "name": ""
+        },
+        {
+          "address": "kujira1he9p3sp4d8yn9r3y9qhaluj66htl7w5x2ys3dh9pa2xl72xnfw3qhur89e",
+          "name": ""
+        },
+        {
+          "address": "kujira1d7jt9zwlnpvf7sskfm57c77pm9mtwczqre75t9k80ees0v523kasss9htj",
+          "name": ""
+        },
+        {
+          "address": "kujira1g5st8p6qdyf23zzerjcxgpr2r7a9wzdyaymu79ngg6ve3m9v3n4sdetv4e",
+          "name": ""
+        },
+        {
+          "address": "kujira14jwhlsg3az20f7keav2axxj205fyv5j8mp6rv5svqwwll3ls9slq6zwleg",
+          "name": ""
+        },
+        {
+          "address": "kujira1hc0xq4mu536na35ypvyr8ud66fl57080m54eg0fd5ce2ns63np3qfh79yt",
+          "name": ""
+        },
+        {
+          "address": "kujira1vrwgc6j6ky6sk4a4x3axcm5fkddk88nqzrlsqkzsegledz58gm4su4exwx",
+          "name": ""
+        },
+        {
+          "address": "kujira1g6tj4m8r9u4l5eruwlnl3j4hltk2h4mzdz37y87n4pmghsz2hpeqagzazr",
+          "name": ""
+        },
+        {
+          "address": "kujira1f320zru64hftad7smdw65zdnz734llw33zcsy9emcfgva64kq5tsdp2rf2",
+          "name": ""
+        },
+        {
+          "address": "kujira1lrk6z5yxjaractukayphr5h45v8sh3j39u25qgrqxyz0hw9wzwtssggsuk",
+          "name": ""
+        },
+        {
+          "address": "kujira1qn4k5ycvvfs6sat36fwvhf6wf073cwxu3af92pr8lu3kyuasq23sct0sjs",
+          "name": ""
+        },
+        {
+          "address": "kujira1c68nuex8p0zld9lusk8zjuca7fnxkh6cqwvlas4438a7ln6m0yeqpksz6r",
+          "name": ""
+        },
+        {
+          "address": "kujira1asl5cn4f0sghl7j5zmaj0zmepqmlzkcff7f7qxh9vh9rsrk7y22q9jcdue",
+          "name": ""
+        },
+        {
+          "address": "kujira1c5stlwfj5kg2ynfd8te3wlw8g4xu98xuqlheahhru0x5ldgz70sssznras",
+          "name": ""
+        },
+        {
+          "address": "kujira1r2dq5nv5yc3mqu9pry4u82nydr9gc3ns72egn8cnq94y6wvf3vxqej67y5",
+          "name": ""
+        },
+        {
+          "address": "kujira14uk4472aku47k96mp2ethu8jud9ws8kkf37zxnqa7ca62rgayawq3xttcj",
+          "name": ""
+        },
+        {
+          "address": "kujira1p2j2cq4g3jjrz53ceku725t4uectn89hw35sehf8fpq9qfzvufeqymyem8",
+          "name": "Staking"
+        },
+        {
+          "address": "kujira14qu82tudtzmfy3ar9fpwyht5cfz2ev8xn2dzy0j4kqjgrv0m9fnqjat22q",
+          "name": "USK Staking Claiming LP AXL-USK"
+        },
+        {
+          "address": "kujira1eg5een86crw46yj3v8ytm0z402yfjwz8j73jmczuydrdtm6f4tjsksnvys",
+          "name": ""
+        },
+        {
+          "address": "kujira145tdwn3sjv7p62u7wtsymyhqyt2xfsw9jyegtaev4hgz9kfs88kqc27v02",
+          "name": ""
+        },
+        {
+          "address": "kujira1w8pe9epm4n4puutd3hhwftgcyvs6p8n32wtcwfjhw8m9t7df0dcqfdttt3",
+          "name": ""
+        },
+        {
+          "address": "kujira1msdu6fwm6y42jckcpra2qgmrawx2rywg9dlg3j5xnge8j7l4377q3rjg46",
+          "name": ""
+        },
+        {
+          "address": "kujira1y5twrw5p2r3qjvuslclgxv6ylxedleh2egwxm5da2x87tjl8aevstd7ad4",
+          "name": ""
+        },
+        {
+          "address": "kujira1qymuzpwtlreymmepwgvkjt2ryf4lflxm56ar747d306xtgmltlgqgl7d0y",
+          "name": ""
+        },
+        {
+          "address": "kujira1hhxjjaxuct0yhugu4nepfvtytavnkwywyyqm9nw6kptezw87k8tq7x2st3",
+          "name": ""
+        },
+        {
+          "address": "kujira1dpt4mg6sknh84wc2dxyw9p5q3negv37nvwth8xpx3r9t0sm2wahqllwuxr",
+          "name": ""
+        },
+        {
+          "address": "kujira1kgcehkjlaznfxtetzuy5xd3nmygcg90jhpg95cn2wuls6fw0fptq9qamke",
+          "name": ""
+        },
+        {
+          "address": "kujira1kv7rxns6th87ky6rwn3h5tnaqu75nqhyy4fj0g5vwejw0xspdw8qsg3d5k",
+          "name": ""
+        },
+        {
+          "address": "kujira14frj8p7jp3urghyf799us96ec0g36028ghu2jdv4mqwzpjhy5ens0rf66g",
+          "name": ""
+        },
+        {
+          "address": "kujira1xl6efqvnxc0x4tpsswnpvvrs8pp3zmscw6f7qy3yk3uuraslux6qvxcdkj",
+          "name": ""
+        },
+        {
+          "address": "kujira1cawgtv9epmjphwuyzlh4hx4c7035vhnpj6stmfsjsuz95kw8uahsksurag",
+          "name": ""
+        },
+        {
+          "address": "kujira105pjue5u9zeqau3xn2f022cyg7ucn8gu0uyljj6hrp3qtpgurg2qv5p8vj",
+          "name": ""
+        },
+        {
+          "address": "kujira14y0wxyv0j3janz4t3j593mneeuzwsw4zwjcn22gh7nlt7eg8an7qnkaznc",
+          "name": ""
+        },
+        {
+          "address": "kujira1tz6kake8fw9kw8fr4pxvdz8j4j2uuylxa6lywxf96el79k927htqdh6fsd",
+          "name": ""
+        },
+        {
+          "address": "kujira1aadcu6xddsceat39mmsrqyz8jflkyzvwmyvq5qgwaafhapvhr7eql3gvxg",
+          "name": ""
+        },
+        {
+          "address": "kujira1v7vcljgp9zsdux2jvs7zfxfc25x2tsrlpycu4m3c62hjeqkjejjsh4g09a",
+          "name": ""
+        },
+        {
+          "address": "kujira1256cktehgt6u4slffyzppr9gtjvg8569hhk96dn99e9jjlr6un8qw2hc2e",
+          "name": ""
+        },
+        {
+          "address": "kujira1jgg7e6rf2yk8dc8lgvqtrh27z2txs8x0yke75vxkwa3ya5gv6rnqf0v4fm",
+          "name": ""
+        },
+        {
+          "address": "kujira1rh47et9n8wzaegnatqazqjny4d58vs06d5e95eqngrhdvcdlrd4q659sm3",
+          "name": ""
+        },
+        {
+          "address": "kujira1fmth24fkynaa9ctpkq9fgnenjf54pqjfxhye7gx6th8mu682gxeq6cvmsq",
+          "name": ""
+        },
+        {
+          "address": "kujira1qh6j4rpud0jsxu8tgpl9yxwnd6mxcpavhvt33fgwtj5jrgv530yqdzzvvr",
+          "name": ""
+        },
+        {
+          "address": "kujira1xwaw6pv802e84nua3vj23hqg5mlnyy37kg3hfqvkaerp0eeq2nasrku7qe",
+          "name": ""
+        },
+        {
+          "address": "kujira1cs05haup96yh8egrjlscdgq95mzgdv2dlhp8j8uv674agxkw72psktlamc",
+          "name": ""
+        },
+        {
+          "address": "kujira1a5j9yhqhx7kwjltwa8qykfaylr3trfggjehnurq4cg75he3fht0qh58kya",
+          "name": ""
+        },
+        {
+          "address": "kujira1465w3e4vl5t6tv530ldwhyy22w3uhq666gk65rv23wr5l4590nsqnw2tt4",
+          "name": ""
+        },
+        {
+          "address": "kujira1jyzt7788p2zlzz28ln4dga3drnx4d8p9843ztlc20rnzah0zwyyqeqgqe7",
+          "name": ""
+        },
+        {
+          "address": "kujira18dul56tkqngqukjcr00pxhmknlep9vc89edy086aex7a8fseh2ksdm9gdc",
+          "name": ""
+        },
+        {
+          "address": "kujira1gr5qydvc4pejk4y95xc7f9axufp4tfcx7sev8gp3kvzrc09yv96srjwcwn",
+          "name": ""
+        },
+        {
+          "address": "kujira1x8qu3gs38p3jw70lupu4ydmp265p6d00p0azdlk7k36rnrxdc5ssndvhcc",
+          "name": ""
+        },
+        {
+          "address": "kujira13fc9eh7tu766yxwnwxsw6jevr2tdqdg70a87lelrzpjxwd2mckpsnfrw5s",
+          "name": ""
+        },
+        {
+          "address": "kujira128urqzss2sg2rj06t0y8gta7lsxaedkkdgt4gz6wqu7rt6dmj59qf06hl9",
+          "name": ""
+        },
+        {
+          "address": "kujira1yzdewed4ckugx4tt9m2myjfarcv53llwq4pcmq9a0p8sjfnc6zvq6kassw",
+          "name": ""
+        },
+        {
+          "address": "kujira10tvyayxa5t8ywppu806p33ep42yurhn6q6ml4lkupg4wtyp0fk5s2uq4y6",
+          "name": ""
+        },
+        {
+          "address": "kujira1gykn49uvuae9cmcuvgndsezz40pru3scpyf5vntqty3fvalumgysdk05ut",
+          "name": ""
+        },
+        {
+          "address": "kujira1aua5j7fmwjw66sp7qnj6uqgth0pxw85ekwwnratf253y89znwc5qsewdex",
+          "name": ""
+        },
+        {
+          "address": "kujira12q6aqpxa4hkgsvkmmlev704ssjh7z4rsr7p3jgd3esyvnfp33jxq4ulv6p",
+          "name": ""
+        },
+        {
+          "address": "kujira17cxk50gl2vks97red9xl7kaxgptpapjr056dnfnygatrnn085ucsgv0l9p",
+          "name": ""
+        },
+        {
+          "address": "kujira1zu0v0uwxrs89hszta9xk4dz4y9sa8n3us47ad50yjmaukxmszkmqvjmgzf",
+          "name": ""
+        },
+        {
+          "address": "kujira1dljvy5s7zm4e6zjwhz4drk6kgd9znjkrn84n99gpypq0cx9aa7ys5hneun",
+          "name": ""
+        },
+        {
+          "address": "kujira14qu82tudtzmfy3ar9fpwyht5cfz2ev8xn2dzy0j4kqjgrv0m9fnqjat22q",
+          "name": ""
+        },
+        {
+          "address": "kujira1hy7nj9e27h6f6rmjv8t9mw2wlemd3l2hq8hrzy7rungxxhdxg8hsyyz3vh",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "name": "Calc",
+      "contracts": [
+        {
+          "address": "kujira1e6fjnq7q20sh9cca76wdkfg69esha5zn53jjewrtjgm4nktk824stzyysu",
+          "name": "DCA"
+        }
+      ]
+    },
+    {
+      "name": "MantaDao",
+      "contracts": [
+        {
+          "address": "kujira12y9ltc6a0vnlce6dkdmkv23jm6euu3zgvnwcwlggd42wgexyvh2srr8r5q",
+          "name": "CW4"
+        },
+        {
+          "address": "kujira15e682nq9jees29rm9j3h030af86lq2qtlejgphlspzqcvs9whf2q00nua5",
+          "name": "CW4 Multisig"
+        },
+        {
+          "address": "kujira1lrd5lpuwym3hhv7y590yulnmqyw6j807p92ptmy3wk8836z9kscq0txr5r",
+          "name": "Staking Rewards"
+        }
+
+      ]
+    },
+    {
+      "name": "DaoDao",
+      "contracts": [
+        {
+          "address": "kujira1ajk7fz7sucxzjc7fdk0k36gjn9h7d9033hewhhjx0wg63tlu4nqsjmdqj5",
+          "denom":"factory/kujira12cjjeytrqcj25uv349thltcygnp9k0kukpct0e/uwink",
+          "name": "WinkDAO"
+        }
+      ]
+    },
+    {
+      "name": "FuzionGovernance",
+      "contracts": [
+        {
+          "address": "kujira1kjvh3rs8l8qesgwez6hjpy86lmc2kc2sg4mtupdw93vqgpuvgf9s0rdanz",
+          "name": "Stake Governance"
+        },
+        {
+          "address": "kujira1qyzqc56nscnwpt60cshdqtgaun55fc3suzpw9wwqkz2v5z07lufsh7hx5r",
+          "name": "Stake Yield Governance"
+        },
+        {
+          "address": "kujira13twcgeclmwx83nunft4kx9lwzxtg5vx6ejtehf3nce8369tpcn4q3kl7jc",
+          "name": "Governance"
+        }
+      ]
+    }
+  ]
+}
